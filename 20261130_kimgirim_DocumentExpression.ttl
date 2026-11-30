@@ -1,0 +1,1199 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mkl: <http://mkliterati.kr/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Class Hierarchy
+mkl:Document a owl:Class .
+mkl:DocumentWork a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentExpression a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentItem a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+
+mkl:D000023 a mkl:DocumentExpression ;
+    dcterms:title "조선의 딸" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000024 a mkl:DocumentExpression ;
+    dcterms:title "안해의 소원" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000025 a mkl:DocumentExpression ;
+    dcterms:title "여름밤의 기원" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000026 a mkl:DocumentExpression ;
+    dcterms:title "그이가 오신다기에" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000027 a mkl:DocumentExpression ;
+    dcterms:title "나의 별" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000028 a mkl:DocumentExpression ;
+    dcterms:title "이화에게" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000029 a mkl:DocumentExpression ;
+    dcterms:title "눈보라 치는 밤" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000030 a mkl:DocumentExpression ;
+    dcterms:title "북간도의 바람" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000060 a mkl:DocumentExpression ;
+    mkl:link <https://tseliot.com/prose/ulysses-order-and-myth> ;
+    dcterms:title "Ulysses, Order, and Myth" ;
+    mkl:titleOriginal "Ulysses, Order, and Myth" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923.11" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000131 a mkl:DocumentExpression ;
+    dcterms:title "과학적 태도와 결별하는 나의 비평체계" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1936.06." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000176 a mkl:DocumentExpression ;
+    dcterms:title "위독" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1936" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000248 a mkl:DocumentExpression ;
+    dcterms:title "마도의 향불" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.11.05.~1933.06.12." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000249 a mkl:DocumentExpression ;
+    dcterms:title "임거정전" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1928.11.21.~1939.07.04." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000251 a mkl:DocumentExpression ;
+    dcterms:title "해는 지평선에" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.09.30.~1933.05.14." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000260 a mkl:DocumentExpression ;
+    dcterms:title "무화과" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931.11.13.~1932.11.12." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000305 a mkl:DocumentExpression ;
+    mkl:URI <https://newslibrary.naver.com/viewer/index.naver?publishDate=1931-07-30&officeId=00020&pageNo=1> ;
+    dcterms:title "동아일보(1931.07.30.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931.07.30." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000322 a mkl:DocumentExpression ;
+    dcterms:title "리얼리즘의 확대와 심화" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000394 a mkl:DocumentExpression ;
+    dcterms:title "오뇌의 무도" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1921" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "역시집" .
+
+mkl:D000406 a mkl:DocumentExpression ;
+    dcterms:title "현대조선시인의 철학적 연구" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.11.20.~1934.12.01." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000408 a mkl:DocumentExpression ;
+    dcterms:title "언어의 임무는 음향과 감정에까지: 번역에 대한 나의 태도" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.09.27.~1934.09.29." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000409 a mkl:DocumentExpression ;
+    dcterms:title "하기예술강좌: 현대 주지주의문학이론의 건설" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.08.05.~1934.08.12." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000410 a mkl:DocumentExpression ;
+    dcterms:title "비평과 과학: 「현대 주지주의문학이론의 건설」 속편" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.08.31.~1934.09.07." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000589 a mkl:DocumentExpression ;
+    dcterms:title "시단의 신세대" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1939.08.18.~1939.08.26." ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000606 a mkl:DocumentExpression ;
+    dcterms:title "현대서정시선" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1936" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000682 a mkl:DocumentExpression ;
+    dcterms:title "왜 우느냐고" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:genre "시" .
+
+mkl:D000683 a mkl:DocumentExpression ;
+    dcterms:title "봄 찾는 마음" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000687 a mkl:DocumentExpression ;
+    dcterms:title "여성조선(1호)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1930.08." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "잡지" .
+
+mkl:D000688 a mkl:DocumentExpression ;
+    dcterms:title "여류 문인 편감 촌평" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.02." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "산문" .
+
+mkl:D000689 a mkl:DocumentExpression ;
+    dcterms:title "신가정(2권 2호)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934.02." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "잡지" .
+
+mkl:D000728 a mkl:DocumentExpression ;
+    dcterms:title "문학(1936.07)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1936.07." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D000736 a mkl:DocumentExpression ;
+    dcterms:title "우리문학(잡지)" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D000737 a mkl:DocumentExpression ;
+    dcterms:title "심화" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000743 a mkl:DocumentExpression ;
+    dcterms:title "대열" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000744 a mkl:DocumentExpression ;
+    dcterms:title "전위시인집" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D000745 a mkl:DocumentExpression ;
+    dcterms:title "발자욱" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000747 a mkl:DocumentExpression ;
+    dcterms:title "「무기와 인간」 단평 1" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933.07.02." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000748 a mkl:DocumentExpression ;
+    dcterms:title "적성(1946.03.)" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D000760 a mkl:DocumentExpression ;
+    dcterms:title "갈등" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000764 a mkl:DocumentExpression ;
+    dcterms:title "그믐밤" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000787 a mkl:DocumentExpression ;
+    dcterms:title "명일" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.11.23.~1933.03.04." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000788 a mkl:DocumentExpression ;
+    dcterms:title "모윤숙 씨의 『리리시즘』, 시집 『빛나는 지역을 읽고』 (상)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "평론" .
+
+mkl:D000789 a mkl:DocumentExpression ;
+    dcterms:title "모윤숙 씨의 『리리시즘』, 시집 『빛나는 지역을 읽고』 (하)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "평론" .
+
+mkl:D000790 a mkl:DocumentExpression ;
+    dcterms:title "무지개" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000792 a mkl:DocumentExpression ;
+    dcterms:title "바닷가에서" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000794 a mkl:DocumentExpression ;
+    dcterms:title "밤하늘" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000796 a mkl:DocumentExpression ;
+    dcterms:title "백구" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.11.01.~1933.03.31." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000797 a mkl:DocumentExpression ;
+    dcterms:title "백화" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.06.08.~1932.11.22." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000800 a mkl:DocumentExpression ;
+    dcterms:title "빛나는 지역(시)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000802 a mkl:DocumentExpression ;
+    dcterms:title "상아탑" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D000805 a mkl:DocumentExpression ;
+    dcterms:title "서반아의 노래" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1930.08." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000851 a mkl:DocumentExpression ;
+    dcterms:title "우수" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000853 a mkl:DocumentExpression ;
+    dcterms:title "이별" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000854 a mkl:DocumentExpression ;
+    dcterms:title "이역단상" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000862 a mkl:DocumentExpression ;
+    dcterms:title "저류" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000863 a mkl:DocumentExpression ;
+    dcterms:title "서문(전야)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1921" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D000888 a mkl:DocumentExpression ;
+    dcterms:title "횃불" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D000891 a mkl:DocumentExpression ;
+    dcterms:title "흙" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.04.12.~1933.07.10." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000900 a mkl:DocumentExpression ;
+    dcterms:title "32년 문단 전망: 어떻게 전개될까? 전개시킬까?" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "추후보충" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000902 a mkl:DocumentExpression ;
+    dcterms:title "객관에 대한 시의 포즈" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1935.07." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000909 a mkl:DocumentExpression ;
+    dcterms:title "김동환론" ;
+    mkl:titleOriginal "金東煥論" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.07." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000910 a mkl:DocumentExpression ;
+    dcterms:title "내게 감화를 준 인물과 그 작품 2: 로맹 롤랑과 장 크리스토프" ;
+    mkl:titleOriginal "내게感化(감화)를준 人物(인물)과그作品(작품) (二(이)) 로맨·로랑과[쟝크리스토프]" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.02.19." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000911 a mkl:DocumentExpression ;
+    dcterms:title "문화의 운명: 20세기 후반기의 전망" ;
+    mkl:titleOriginal "文化의 運命(20世紀後半期의 展望)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1950.03." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000912 a mkl:DocumentExpression ;
+    dcterms:title "민족문화의 성격" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1946.11.03." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000914 a mkl:DocumentExpression ;
+    dcterms:title "소설의 파격: 카뮈의 「페스트」에 대하여" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1950.05." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000919 a mkl:DocumentExpression ;
+    dcterms:title "예술에 있어서의 정신과 기술" ;
+    mkl:titleOriginal "藝術에 있어서의 精神과 技術" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1948.10." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000920 a mkl:DocumentExpression ;
+    dcterms:title "이상의 문학의 한 모습: 동양에의 반역" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1949.04.26." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000921 a mkl:DocumentExpression ;
+    dcterms:title "이상의 문학의 한 모습: 절박한 매력" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1949.04.27." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000928 a mkl:DocumentExpression ;
+    dcterms:title "청중 없는 음악회" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.01." ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000929 a mkl:DocumentExpression ;
+    dcterms:title "평론가 이원조군, 민족과 자유와 인류의 편에 서라" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "추후보충" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000933 a mkl:DocumentExpression ;
+    mkl:URI <https://newslibrary.naver.com/viewer/index.naver?articleId=1935120500239204002&editNo=1&printCount=1&publishDate=1935-12-05&officeId=00023&pageNo=4&printNo=5221&publishType=00020> ;
+    dcterms:title "현대비평의 딜레마: 비평·감상·제작의 한계에 대하여 4" ;
+    mkl:titleOriginal "現代批評의 『딀렘마』―批評·鑑賞·製作의 限界에 對하여 4" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1935.12.05." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000940 a mkl:DocumentExpression ;
+    dcterms:title "현대와 시의 르네상스: 문화부면과 그것의 향수범위 7" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "추후보충" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000941 a mkl:DocumentExpression ;
+    dcterms:title "현대와 시의 르네상스: 문화부면과 그것의 향수범위 8" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "추후보충" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000942 a mkl:DocumentExpression ;
+    dcterms:title "현대와 시의 르네상스: 문화부면과 그것의 향수범위 9" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "추후보충" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000943 a mkl:DocumentExpression ;
+    dcterms:title "현 문단의 부진과 그 전망, 문예시평" ;
+    mkl:titleOriginal "現文壇의 부진과 그 전망, 文藝時評" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.10." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000944 a mkl:DocumentExpression ;
+    dcterms:title "서문(초현실주의혁명)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "서문" .
+
+mkl:D000945 a mkl:DocumentExpression ;
+    dcterms:title "시와 르네상스" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1947" ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
+
+mkl:D000980 a mkl:DocumentExpression ;
+    dcterms:title "자유신문(1948.11.07.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1948.11.07." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "신문" .
+
+mkl:D000981 a mkl:DocumentExpression ;
+    dcterms:title "서울신문(1946.11.03.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1946.11.03." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "신문" .
+
+mkl:D000983 a mkl:DocumentExpression ;
+    mkl:URI <https://newslibrary.naver.com/viewer/index.naver?publishDate=1932-02-19&officeId=00020&pageNo=1> ;
+    dcterms:title "동아일보(1932.02.19.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.02.19." ;
+    dcterms:type "책" ;
+    mkl:genre "신문" .
+
+mkl:D001013 a mkl:DocumentExpression ;
+    dcterms:title "태양신문(1949.04.26.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1949.04.26." ;
+    dcterms:type "책" ;
+    mkl:genre "신문" .
+
+mkl:D001014 a mkl:DocumentExpression ;
+    dcterms:title "태양신문(1949.04.27.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1949.04.27." ;
+    dcterms:type "책" ;
+    mkl:genre "신문" .
+
+mkl:D001015 a mkl:DocumentExpression ;
+    dcterms:title "동광 35호(1932.07.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.07." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D001016 a mkl:DocumentExpression ;
+    dcterms:title "동광 38호(1932.10.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1932.10." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D001018 a mkl:DocumentExpression ;
+    mkl:URI <http://lod.nl.go.kr/resource/CNTS-00089004424> ;
+    dcterms:title "문장 3권 5호(1948.10.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1948.10." ;
+    dcterms:type "책" ;
+    mkl:genre "잡지" .
+
+mkl:D001019 a mkl:DocumentExpression ;
+    dcterms:title "문학 6권 3호(1950.05.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1950.05." ;
+    dcterms:type "책" ;
+    mkl:genre "잡지" .
+
+mkl:D001024 a mkl:DocumentExpression ;
+    dcterms:title "신문화(1947)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1947" ;
+    dcterms:type "책" ;
+    mkl:genre "잡지" .
+
+mkl:D001025 a mkl:DocumentExpression ;
+    dcterms:title "예술(1935.07.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1935.07." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D001026 a mkl:DocumentExpression ;
+    mkl:URI <http://lod.nl.go.kr/resource/CNTS-00130157640> ;
+    dcterms:title "인문평론 2권 5호(1940.05.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1940.05." ;
+    dcterms:type "책" ;
+    mkl:genre "잡지" .
+
+mkl:D001036 a mkl:DocumentExpression ;
+    dcterms:title "미학의 기초" ;
+    mkl:titleOriginal "Foundations of Aesthetics" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001037 a mkl:DocumentExpression ;
+    dcterms:title "의미의 의미" ;
+    mkl:titleOriginal "The Meaning of Meaning" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001038 a mkl:DocumentExpression ;
+    dcterms:title "과학과 시" ;
+    mkl:titleOriginal "Science and Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1926" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001039 a mkl:DocumentExpression ;
+    dcterms:title "실천적 비평" ;
+    mkl:titleOriginal "Practical Criticism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001040 a mkl:DocumentExpression ;
+    dcterms:title "콜리지와 상상력" ;
+    mkl:titleOriginal "Coleridge on Imagination" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001041 a mkl:DocumentExpression ;
+    dcterms:title "수사학의 철학" ;
+    mkl:titleOriginal "The Philosophy of Rhetoric" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1936" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001042 a mkl:DocumentExpression ;
+    mkl:link <https://www.fadedpage.com/books/20250919/html.php> ;
+    dcterms:title "오프 브로드웨이: 연극에 대한 에세이" ;
+    mkl:titleOriginal "Off Broadway: Essays About the Theater" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1947" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D001043 a mkl:DocumentExpression ;
+    mkl:link <https://tseliot.com/prose/the-use-of-poetry-and-the-use-of-criticism> ;
+    dcterms:title "시의 용도와 비평의 용도" ;
+    mkl:titleOriginal "The Use of Poetry and the Use of Criticism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D001044 a mkl:DocumentExpression ;
+    dcterms:title "느낌과 감정" ;
+    mkl:titleOriginal "Feelings and Emotions" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D001045 a mkl:DocumentExpression ;
+    mkl:link <https://babel.hathitrust.org/cgi/pt?id=uc1.31822013772587> ;
+    dcterms:title "느낌과 감정: 위튼버그 심포지엄" ;
+    mkl:titleOriginal "Feelings And Emotions: The Wittenberg Symposium" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001046 a mkl:DocumentExpression ;
+    dcterms:title "미학에서의 느낌과 감정의 역할" ;
+    mkl:titleOriginal "The Role of Feeling and Emotion in Aesthetics" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D001047 a mkl:DocumentExpression ;
+    dcterms:title "심리 유형" ;
+    mkl:titleOriginal "Psychological Types" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D001048 a mkl:DocumentExpression ;
+    dcterms:title "심리학과 예술" ;
+    mkl:titleOriginal "Psychology and Art" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D001049 a mkl:DocumentExpression ;
+    mkl:link <https://web.english.upenn.edu/~cavitch/pdf-library/Auden_Psychology_and_Art.pdf> ;
+    dcterms:title "오늘날의 예술" ;
+    mkl:titleOriginal "The Arts To-Day" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001051 a mkl:DocumentExpression ;
+    dcterms:title "비평과 위기" ;
+    mkl:titleOriginal "Criticism and Crisis" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D001052 a mkl:DocumentExpression ;
+    mkl:link <https://babel.hathitrust.org/cgi/pt?id=uc1.$b31790> ;
+    dcterms:title "시의 비평" ;
+    mkl:titleOriginal "Critique of Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D001059 a mkl:DocumentExpression ;
+    dcterms:title "과학과 사회의 미래" ;
+    mkl:titleOriginal "Science and the Future of Society" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1939" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D001060 a mkl:DocumentExpression ;
+    dcterms:title "근대 세계의 지성: 존 듀이의 철학" ;
+    mkl:titleOriginal "Intelligence in the Modern World: John Dewey’s Philosophy" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1939" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001061 a mkl:DocumentExpression ;
+    dcterms:title "현대미술의 원리" ;
+    mkl:titleOriginal "Art Now" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001062 a mkl:DocumentExpression ;
+    dcterms:title "영시와 영산문의 운동들" ;
+    mkl:titleOriginal "Movements in Modern English Poetry and Prose" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1927" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001063 a mkl:DocumentExpression ;
+    dcterms:title "문학과 변화하는 문명" ;
+    mkl:titleOriginal "Literature and a changing civilisation" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001064 a mkl:DocumentExpression ;
+    mkl:link <https://www.gutenberg.org/files/38219/38219-h/38219-h.htm> ;
+    dcterms:title "정신분석 입문 강의" ;
+    mkl:titleOriginal "A General Introduction to Psychoanalysis" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001065 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/dli.ernet.13124/page/19/mode/2up> ;
+    dcterms:title "논문집 4" ;
+    mkl:titleOriginal "Collected Papers Ⅳ" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1948" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001066 a mkl:DocumentExpression ;
+    dcterms:title "근대 영시로의 열쇠" ;
+    mkl:titleOriginal "A Key to Modern English Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001068 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/in.ernet.dli.2015.220297/> ;
+    dcterms:title "에세이 선집" ;
+    mkl:titleOriginal "Selected Essays" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D001069 a mkl:DocumentExpression ;
+    mkl:link <https://dn760109.eu.archive.org/0/items/AlfredAyer/LanguageTruthAndLogic.pdf> ;
+    dcterms:title "언어 논리 진리" ;
+    mkl:titleOriginal "Language, Truth and Logic" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1936" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001070 a mkl:DocumentExpression ;
+    dcterms:title "이론물리학의 방법에 대하여" ;
+    mkl:titleOriginal "On the Method of Theoretical Physics" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001071 a mkl:DocumentExpression ;
+    dcterms:title "철학에서의 과학적 방법론" ;
+    mkl:titleOriginal "Scientific Method in Philosophy" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001072 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/dli.ernet.11708/mode/2up> ;
+    dcterms:title "외부 세계의 인식" ;
+    mkl:titleOriginal "Our Knowledge of the External World" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001074 a mkl:DocumentExpression ;
+    dcterms:title "과학적 방법론" ;
+    mkl:titleOriginal "Scientific Method" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문집" .
+
+mkl:D001075 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/in.ernet.dli.2015.136409> ;
+    dcterms:title "언어의 논리적 통사론" ;
+    mkl:titleOriginal "The Logical Syntax of Language" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001076 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/in.ernet.dli.2015.188295> ;
+    dcterms:title "논리 실증주의, 실용주의, 그리고 과학적 경험주의" ;
+    mkl:titleOriginal "Logical Positivism, Pragmatism, and Scientific Empiricism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001083 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/in.ernet.dli.2015.227692> ;
+    dcterms:title "심리학: 변화하는 관점" ;
+    mkl:titleOriginal "Psychology: The Changing Outlook" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001084 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/stream/feelingsandemoti029634mbp/feelingsandemoti029634mbp_djvu.txt> ;
+    dcterms:title "신체모방적 반사로서의 감정" ;
+    mkl:titleOriginal "Emotions as Somato-Mimetic Reflexes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D001085 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/feelingsemotions0000alfr/page/n5/mode/2up> ;
+    dcterms:title "느낌과 감정:비텐베르크 심포지움" ;
+    mkl:titleOriginal "Feelings and Emotions: The Wittenberg Symposium" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문집" .
+
+mkl:D001086 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/feelingsemotions0000alfr/page/n5/mode/2up> ;
+    dcterms:title "활동에 대한 불쾌감과 즐거움" ;
+    mkl:titleOriginal "DISPLEASURE AND PLEASURE IN RELATION TO ACTIVITY" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D001087 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/psychologyfroms00watsgoog> ;
+    dcterms:title "행동주의적 관점에서 본 심리학" ;
+    mkl:titleOriginal "Psychology from the Standpoint of a Behaviorist" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001089 a mkl:DocumentExpression ;
+    mkl:link <https://archive.org/details/feelingsemotions0000alfr/page/n5/mode/2up> ;
+    dcterms:title "감정의 본질" ;
+    mkl:titleOriginal "The Essence of Feeling" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D001090 a mkl:DocumentExpression ;
+    mkl:link <https://www.gutenberg.org/files/79014/79014-h/79014-h.htm> ;
+    dcterms:title "게슈탈트 심리학" ;
+    mkl:titleOriginal "Gestalt Psychology" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001093 a mkl:DocumentExpression ;
+    dcterms:title "불사조(시)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001098 a mkl:DocumentExpression ;
+    dcterms:title "숭고에 대하여(번역서)" ;
+    mkl:titleOriginal "Longinus on the Sublime" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1899" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001101 a mkl:DocumentExpression ;
+    dcterms:title "문학평전" ;
+    mkl:titleOriginal "Biographia Literaria" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1817" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D001102 a mkl:DocumentExpression ;
+    dcterms:title "프루프록의 연가" ;
+    mkl:titleOriginal "The Love Song of J. Alfred Prufrock" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001103 a mkl:DocumentExpression ;
+    mkl:link <https://www.schweitzer-online.de/ebook/Spender/Selected-Poems-Stephen-Spender/9780571264513/A29938300/> ;
+    dcterms:title "모든 이 사건들에서 이 폭락에서 전쟁에서 경기에서(시)" ;
+    mkl:titleOriginal "From All These Events, from the Slump, from the War, from the Boom" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001104 a mkl:DocumentExpression ;
+    dcterms:title "초현실주의에 대한 간략한 개요" ;
+    mkl:titleOriginal "A Short Survey of Surrealism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001126 a mkl:DocumentExpression ;
+    dcterms:title "작시론(김억 번역)" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001158 a mkl:DocumentExpression ;
+    dcterms:title "죽음의 즐거움(김억 번역)" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001172 a mkl:DocumentExpression ;
+    dcterms:title "소설의 미학" ;
+    mkl:titleOriginal "L’esthétique du roman" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이" .
+
+mkl:D001173 a mkl:DocumentExpression ;
+    mkl:link <https://obtic.huma-num.fr/obvil-web/corpus/critique/thibaudet_reflexions-roman> ;
+    dcterms:title "소설에 대한 고찰" ;
+    mkl:titleOriginal "Réflexions sur le roman" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1938" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이집" .
+
+mkl:D001174 a mkl:DocumentExpression ;
+    mkl:link <https://www.poetryfoundation.org/poetrymagazine/articles/58900/a-few-donts-by-an-imagiste> ;
+    dcterms:title "이미지스트의 몇 가지 금지사항" ;
+    mkl:titleOriginal "A Few Don'ts by an Imagiste" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913.03." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이" .
+
+mkl:D001175 a mkl:DocumentExpression ;
+    dcterms:title "시(미국 잡지) 1913년 3월호" ;
+    mkl:titleOriginal "Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913.03." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D001188 a mkl:DocumentExpression ;
+    dcterms:title "1939년 이후의 시" ;
+    mkl:titleOriginal "Poetry Since 1939" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1946" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "비평집" .
+
+mkl:D001383 a mkl:DocumentExpression ;
+    dcterms:title "신미 시단의 회고와 비판" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931.12.07." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D001459 a mkl:DocumentExpression ;
+    dcterms:title "중앙일보(1931.12.07.)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1931.12.07." ;
+    dcterms:type "책" ;
+    mkl:genre "신문" .

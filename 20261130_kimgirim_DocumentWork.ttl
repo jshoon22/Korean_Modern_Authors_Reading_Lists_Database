@@ -1,0 +1,5847 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mkl: <http://mkliterati.kr/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Class Hierarchy
+mkl:Document a owl:Class .
+mkl:DocumentWork a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentExpression a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentItem a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+
+mkl:D000001 a mkl:DocumentWork ;
+    dcterms:title "악의 꽃" ;
+    mkl:titleOriginal "Les Fleurs du mal" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1857" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000002 a mkl:DocumentWork ;
+    dcterms:title "매월" ;
+    mkl:titleOriginal "梅月" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1924" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000003 a mkl:DocumentWork ;
+    dcterms:title "벨 아미" ;
+    mkl:titleOriginal "Bel Ami" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1885" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000004 a mkl:DocumentWork ;
+    dcterms:title "미래의 생활 풍경" ;
+    mkl:titleOriginal "Scènes de la vie future" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "기행문" .
+
+mkl:D000005 a mkl:DocumentWork ;
+    dcterms:title "스테판 말라르메" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000006 a mkl:DocumentWork ;
+    dcterms:title "문학의 진화에 대한 질문" ;
+    mkl:titleOriginal "Enquête sur l’évolution littéraire" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "인터뷰" .
+
+mkl:D000007 a mkl:DocumentWork ;
+    mkl:link <https://rpo.library.utoronto.ca/content/auguries-innocence> ;
+    dcterms:title "순수의 전조" ;
+    mkl:titleOriginal "Auguries of Innocence" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1803" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000008 a mkl:DocumentWork ;
+    mkl:link <https://www.lyriktheorie.uni-wuppertal.de/texte/1905_romains1.html> ;
+    dcterms:title "전일적 감정과 시" ;
+    mkl:titleOriginal "Les sentiments unanimes et la poésie" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1905" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "매니페스토" .
+
+mkl:D000009 a mkl:DocumentWork ;
+    dcterms:title "미래주의의 창립과 선언" ;
+    mkl:titleOriginal "Fondazione e Manifesto del Futurismo" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1909" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "매니페스토" .
+
+mkl:D000010 a mkl:DocumentWork ;
+    dcterms:title "전쟁 편지(1917.08.18.)" ;
+    mkl:titleOriginal "Lettres de guerre(1917.08.18.)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "편지" .
+
+mkl:D000011 a mkl:DocumentWork ;
+    dcterms:title "동물들과 그들의 인간들, 인간들과 그들의 동물들" ;
+    mkl:titleOriginal "Les Animaux et leurs hommes, les hommes et leurs animaux" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000012 a mkl:DocumentWork ;
+    dcterms:title "초현실주의혁명" ;
+    mkl:titleOriginal "La Révolution surréaliste" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "잡지" .
+
+mkl:D000013 a mkl:DocumentWork ;
+    dcterms:title "유진오" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000014 a mkl:DocumentWork ;
+    dcterms:title "버지니아 울프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000015 a mkl:DocumentWork ;
+    dcterms:title "율리시즈(ユリシーズ)" ;
+    mkl:titleOriginal "ユリシーズ" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000016 a mkl:DocumentWork ;
+    dcterms:title "율리시즈(Ulysses)" ;
+    mkl:titleOriginal "Ulysses" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "소설" .
+
+mkl:D000017 a mkl:DocumentWork ;
+    dcterms:title "모파상" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000018 a mkl:DocumentWork ;
+    dcterms:title "이효석" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000019 a mkl:DocumentWork ;
+    dcterms:title "사토미 톤" ;
+    mkl:titleOriginal "里見 弴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000020 a mkl:DocumentWork ;
+    dcterms:title "부러진 날개" ;
+    mkl:titleOriginal "The Broken Wing" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000031 a mkl:DocumentWork ;
+    dcterms:title "노자영" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000041 a mkl:DocumentWork ;
+    dcterms:title "주사위 통" ;
+    mkl:titleOriginal "Le Cornet à dés" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1916" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "산문시집" .
+
+mkl:D000042 a mkl:DocumentWork ;
+    dcterms:title "강인하고 성실하게" ;
+    mkl:titleOriginal "Derb und Tüchtig" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000043 a mkl:DocumentWork ;
+    dcterms:title "서동시집" ;
+    mkl:titleOriginal "West-östlicher Divan" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000044 a mkl:DocumentWork ;
+    dcterms:title "젊은 시인에게 보내는 편지" ;
+    mkl:titleOriginal "A Letter to a Young Poet" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "편지" .
+
+mkl:D000045 a mkl:DocumentWork ;
+    dcterms:title "박화성" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "유건수" .
+
+mkl:D000046 a mkl:DocumentWork ;
+    mkl:link <https://en.wikisource.org/wiki/Page%3AKarl_Kautsky_-_The_Class_Struggle_%28Erfurt_Program%29_-_tr._William_Edward_Bohn_%281910%29.djvu/44> ;
+    dcterms:title "에르푸르트 강령" ;
+    mkl:titleOriginal "Das Erfurter Programm in seinem grundsätzlichen Teil erläutert" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "강령" .
+
+mkl:D000048 a mkl:DocumentWork ;
+    dcterms:title "게오르크 찰맨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000049 a mkl:DocumentWork ;
+    dcterms:title "아르튀르 랭보" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000050 a mkl:DocumentWork ;
+    dcterms:title "폴 베를렌" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000051 a mkl:DocumentWork ;
+    dcterms:title "아서 시먼스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000052 a mkl:DocumentWork ;
+    dcterms:title "헤겔" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000053 a mkl:DocumentWork ;
+    dcterms:title "카를 카우츠키" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000054 a mkl:DocumentWork ;
+    dcterms:title "S. J. 러트거스" ;
+    mkl:titleOriginal "S. J. Rutgers" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000055 a mkl:DocumentWork ;
+    dcterms:title "존 러스킨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000056 a mkl:DocumentWork ;
+    dcterms:title "에드워드 카펜터" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000057 a mkl:DocumentWork ;
+    dcterms:title "톨스토이" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000058 a mkl:DocumentWork ;
+    dcterms:title "앙드레 지드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000059 a mkl:DocumentWork ;
+    dcterms:title "폴 발레리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000062 a mkl:DocumentWork ;
+    dcterms:title "전야(前夜)" ;
+    mkl:titleOriginal "Nakanune" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1860" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000064 a mkl:DocumentWork ;
+    dcterms:title "프루프록과 그 밖의 관찰들" ;
+    mkl:titleOriginal "Prufrock and Other Observations" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000065 a mkl:DocumentWork ;
+    mkl:link <https://poets.org/poem/morning-window> ;
+    dcterms:title "창 머리의 아침" ;
+    mkl:titleOriginal "Morning at the window" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000066 a mkl:DocumentWork ;
+    mkl:link <https://en.wikipedia.org/wiki/Murder_in_the_Cathedral> ;
+    dcterms:title "대성당의 살인" ;
+    mkl:titleOriginal "Murder in the Cathedral" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D000067 a mkl:DocumentWork ;
+    mkl:link <https://tseliot.com/editorials/the-rock> ;
+    dcterms:title "반석(盤石)" ;
+    mkl:titleOriginal "The Rock" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D000068 a mkl:DocumentWork ;
+    mkl:link <https://en.wikipedia.org/wiki/Sevastopol_Sketches> ;
+    dcterms:title "세바스토폴리 이야기" ;
+    mkl:titleOriginal "Севастопольские рассказы" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1855" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000069 a mkl:DocumentWork ;
+    mkl:link <https://en.wikipedia.org/wiki/The_Naked_and_the_Dead> ;
+    dcterms:title "나자와 사자" ;
+    mkl:titleOriginal "the naked and the dead" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1948" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000071 a mkl:DocumentWork ;
+    dcterms:title "전쟁과 평화" ;
+    mkl:titleOriginal "Война и мир" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1869" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000072 a mkl:DocumentWork ;
+    dcterms:title "장 크리스토프" ;
+    mkl:titleOriginal "Jean-Christophe" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1904" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000073 a mkl:DocumentWork ;
+    dcterms:title "황무지" ;
+    mkl:titleOriginal "The Waste Land" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000074 a mkl:DocumentWork ;
+    dcterms:title "제프리 초서" ;
+    mkl:titleOriginal "Geoffrey Chaucer" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000075 a mkl:DocumentWork ;
+    dcterms:title "T. E. 흄" ;
+    mkl:titleOriginal "Thomas Ernest Hulme" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000077 a mkl:DocumentWork ;
+    dcterms:title "이원조" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000078 a mkl:DocumentWork ;
+    dcterms:title "수상록" ;
+    mkl:titleOriginal "The Essays" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1597" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "산문" .
+
+mkl:D000080 a mkl:DocumentWork ;
+    mkl:link <https://onlinelibrary.wiley.com/doi/10.1002/andp.19053221004> ;
+    dcterms:title "Zur Elektrodynamik bewegter Körper" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1905" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D000081 a mkl:DocumentWork ;
+    mkl:link <https://libertadacademica.com/Cuantica/ModernaHist/Einstein1948.pdf> ;
+    dcterms:title "A Generalized Theory of Gravitation" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1948.01." ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D000083 a mkl:DocumentWork ;
+    mkl:link <https://monoskop.org/images/f/f5/Malinowski_Bronislaw_A_Scientific_Theory_of_Culture_and_Other_Essays_1961.pdf> ;
+    dcterms:title "A Scientific Theory of Culture and Other Essays" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1944" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D000084 a mkl:DocumentWork ;
+    dcterms:title "L’existentialisme est un humanisme" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1947" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D000085 a mkl:DocumentWork ;
+    dcterms:title "페스트" ;
+    mkl:titleOriginal "La Peste" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1947" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000086 a mkl:DocumentWork ;
+    dcterms:title "누구를 위하여 종은 울리나" ;
+    mkl:titleOriginal "For Whom the Bell Tolls" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1940" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000087 a mkl:DocumentWork ;
+    dcterms:title "The Shape of Things to Come" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000088 a mkl:DocumentWork ;
+    dcterms:title "훌륭한 새 세계" ;
+    mkl:titleOriginal "Brave New World" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000089 a mkl:DocumentWork ;
+    dcterms:title "버트런드 러셀" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000090 a mkl:DocumentWork ;
+    dcterms:title "서머싯 몸" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000091 a mkl:DocumentWork ;
+    dcterms:title "그레엄 그린" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000092 a mkl:DocumentWork ;
+    dcterms:title "이몰린 본" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000093 a mkl:DocumentWork ;
+    dcterms:title "마칸드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000094 a mkl:DocumentWork ;
+    dcterms:title "찰스 디킨스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000095 a mkl:DocumentWork ;
+    dcterms:title "J. B. 프리스틀리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000096 a mkl:DocumentWork ;
+    dcterms:title "헨리 제임스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000097 a mkl:DocumentWork ;
+    dcterms:title "골즈워디" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000098 a mkl:DocumentWork ;
+    dcterms:title "인간 희극" ;
+    mkl:titleOriginal "La Comédie humaine" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1829" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D000099 a mkl:DocumentWork ;
+    dcterms:title "폴 부르제" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000100 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/poems/47393/anthem-for-doomed-youth> ;
+    dcterms:title "Anthem for Doomed Youth" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000101 a mkl:DocumentWork ;
+    dcterms:title "말테의 수기" ;
+    mkl:titleOriginal "Die Aufzeichnungen des Malte Laurids Brigge" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1910" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000102 a mkl:DocumentWork ;
+    dcterms:title "화폐위조범" ;
+    mkl:titleOriginal "Les Faux-Monnayeurs" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000103 a mkl:DocumentWork ;
+    dcterms:title "최남선" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000104 a mkl:DocumentWork ;
+    dcterms:title "정인보" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000105 a mkl:DocumentWork ;
+    dcterms:title "이병기" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000106 a mkl:DocumentWork ;
+    dcterms:title "이은상" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000107 a mkl:DocumentWork ;
+    dcterms:title "조운" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000111 a mkl:DocumentWork ;
+    dcterms:title "동창이 밝았느냐" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000112 a mkl:DocumentWork ;
+    dcterms:title "간밤에 부던 바람에" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000113 a mkl:DocumentWork ;
+    dcterms:title "가마귀 검다하고" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000114 a mkl:DocumentWork ;
+    dcterms:title "내 언제 신이 없어" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000115 a mkl:DocumentWork ;
+    dcterms:title "어져 내일이여" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000116 a mkl:DocumentWork ;
+    dcterms:title "청산리 벽계수야" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000117 a mkl:DocumentWork ;
+    dcterms:title "겨울날 다사한 볕을" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시조" .
+
+mkl:D000118 a mkl:DocumentWork ;
+    mkl:link <https://www.lyriktheorie.uni-wuppertal.de/texte/1877_pater1.html> ;
+    dcterms:title "The School of Giorgione" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1877.10." ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "산문" .
+
+mkl:D000119 a mkl:DocumentWork ;
+    dcterms:title "쇼펜하우어" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000120 a mkl:DocumentWork ;
+    dcterms:title "베르그송" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000121 a mkl:DocumentWork ;
+    dcterms:title "임어당" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000122 a mkl:DocumentWork ;
+    mkl:link <https://ia801406.us.archive.org/9/items/newerspirit0000vfca/newerspirit0000vfca.pdf?utm_source=chatgpt.com> ;
+    dcterms:title "The Newer Spirit: A Sociological Criticism of Literature" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000123 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/in.ernet.dli.2015.461358> ;
+    dcterms:title "Coleridge on Imagination" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000126 a mkl:DocumentWork ;
+    dcterms:title "The Fortnightly Review(1877.10.)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000127 a mkl:DocumentWork ;
+    mkl:link <https://www.scribd.com/document/955166079/Gustave-Lanson-1> ;
+    dcterms:title "Méthodes de l’histoire littéraire" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000128 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/B-001-015-449> ;
+    dcterms:title "International Encyclopedia of Unified Science" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000129 a mkl:DocumentWork ;
+    mkl:link <https://www.jstor.org/stable/26540315> ;
+    dcterms:title "Die physikalische Sprache als Universalsprache der Wissenschaft" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000130 a mkl:DocumentWork ;
+    dcterms:title "논리철학논고" ;
+    mkl:titleOriginal "Tractatus Logico-Philosophicus" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1921" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000132 a mkl:DocumentWork ;
+    mkl:link <https://oll.libertyfund.org/titles/bacon-novum-organum> ;
+    dcterms:title "신기관" ;
+    mkl:titleOriginal "Novum Organum" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1620" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000133 a mkl:DocumentWork ;
+    dcterms:title "Inventaires: Inquiétude et reconstruction. Essai sur la littérature d’après-guerre" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000134 a mkl:DocumentWork ;
+    dcterms:title "Humanisme intégral: Problèmes temporels et spirituels d’une nouvelle chrétienté" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1936" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000135 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/afterstrangegods00eliouoft?utm_source=chatgpt.com> ;
+    dcterms:title "After Strange Gods: A Primer of Modern Heresy" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000136 a mkl:DocumentWork ;
+    mkl:link <https://bradbirzer.com/wp-content/uploads/2014/11/criterion-vol-2-no-5-october-1923.pdf> ;
+    dcterms:title "The Function of Criticism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "비평" .
+
+mkl:D000137 a mkl:DocumentWork ;
+    dcterms:title "비엔나" ;
+    mkl:titleOriginal "Vienna" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000138 a mkl:DocumentWork ;
+    mkl:link <https://modjourn.org/issue/bdr524667/> ;
+    dcterms:title "포플러" ;
+    mkl:titleOriginal "The poplar" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1915" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000139 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/incidences00gide/incidences00gide_djvu.txt?utm_source=chatgpt.com> ;
+    dcterms:title "Réponse à une enquête de La Renaissance sur le classicisme" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1921" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "비평" .
+
+mkl:D000140 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/forlancelotandre00elio/page/n7/mode/2up> ;
+    dcterms:title "For Lancelot Andrewes: Essays on Style and Order" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000144 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/phasesofenglishp0000read?> ;
+    dcterms:title "Phases of English Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000145 a mkl:DocumentWork ;
+    dcterms:title "상선 테나시티" ;
+    mkl:titleOriginal "Le Paquebot Tenacity" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D000146 a mkl:DocumentWork ;
+    dcterms:title "계산기" ;
+    mkl:titleOriginal "The Adding Machine" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D000147 a mkl:DocumentWork ;
+    mkl:link <https://gutenberg.ca/ebooks/maughamws-summingup/maughamws-summingup-00-h.html?> ;
+    dcterms:title "서밍 업" ;
+    mkl:titleOriginal "The Summing Up" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1938" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "수필집" .
+
+mkl:D000148 a mkl:DocumentWork ;
+    dcterms:title "황진이" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000149 a mkl:DocumentWork ;
+    dcterms:title "호메로스" ;
+    mkl:titleOriginal "Ὅμηρος" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000150 a mkl:DocumentWork ;
+    dcterms:title "호라티우스" ;
+    mkl:titleOriginal "Horatius" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000151 a mkl:DocumentWork ;
+    dcterms:title "허버트 리드" ;
+    mkl:titleOriginal "Herbert Read" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000152 a mkl:DocumentWork ;
+    dcterms:title "하이데거" ;
+    mkl:titleOriginal "Heidegger" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000153 a mkl:DocumentWork ;
+    dcterms:title "하루야마 유키오" ;
+    mkl:titleOriginal "春山行夫" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000154 a mkl:DocumentWork ;
+    dcterms:title "피카소" ;
+    mkl:titleOriginal "Picasso" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000155 a mkl:DocumentWork ;
+    dcterms:title "플라톤" ;
+    mkl:titleOriginal "Πλάτων" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000156 a mkl:DocumentWork ;
+    dcterms:title "마르셀 프루스트" ;
+    mkl:titleOriginal "Marcel Proust" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000157 a mkl:DocumentWork ;
+    dcterms:title "폴 모랑" ;
+    mkl:titleOriginal "Paul Morand" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000158 a mkl:DocumentWork ;
+    dcterms:title "김기림" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000159 a mkl:DocumentWork ;
+    dcterms:title "이반 투르게네프" ;
+    mkl:titleOriginal "Ivan Turgenev" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000160 a mkl:DocumentWork ;
+    dcterms:title "키르케고르" ;
+    mkl:titleOriginal "Kierkegaard" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000161 a mkl:DocumentWork ;
+    dcterms:title "클라라 보" ;
+    mkl:titleOriginal "Clara Bow" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000162 a mkl:DocumentWork ;
+    dcterms:title "쾌락주의자 마리우스" ;
+    mkl:titleOriginal "Marius the Epicurean" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1885" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000163 a mkl:DocumentWork ;
+    dcterms:title "칸트" ;
+    mkl:titleOriginal "Kant" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000164 a mkl:DocumentWork ;
+    dcterms:title "최재서" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000165 a mkl:DocumentWork ;
+    dcterms:title "쥘 라포르그" ;
+    mkl:titleOriginal "Jules Laforgue" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000166 a mkl:DocumentWork ;
+    dcterms:title "조세프 방드리에스" ;
+    mkl:titleOriginal "Joseph Vendryes" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000167 a mkl:DocumentWork ;
+    dcterms:title "조르주 위네" ;
+    mkl:titleOriginal "Georges Hugnet" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000168 a mkl:DocumentWork ;
+    dcterms:title "조르주 에쿠트" ;
+    mkl:titleOriginal "Georges Eekhoud" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000169 a mkl:DocumentWork ;
+    dcterms:title "조르주 셰네비에르" ;
+    mkl:titleOriginal "Georges Chennevière" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000170 a mkl:DocumentWork ;
+    dcterms:title "사르트르" ;
+    mkl:titleOriginal "Sartre" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000171 a mkl:DocumentWork ;
+    dcterms:title "자크 마리탱" ;
+    mkl:titleOriginal "Jacques Maritain" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000172 a mkl:DocumentWork ;
+    dcterms:title "이폴리트 테느" ;
+    mkl:titleOriginal "Hippolyte Taine" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000173 a mkl:DocumentWork ;
+    dcterms:title "이양하" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000174 a mkl:DocumentWork ;
+    dcterms:title "1984" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1949" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000175 a mkl:DocumentWork ;
+    dcterms:title "유진 졸라스" ;
+    mkl:titleOriginal "Eugene Jolas" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000177 a mkl:DocumentWork ;
+    dcterms:title "월트 휘트먼" ;
+    mkl:titleOriginal "Walt Whitman" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000178 a mkl:DocumentWork ;
+    dcterms:title "월터 페이터" ;
+    mkl:titleOriginal "Walter Pater" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000179 a mkl:DocumentWork ;
+    dcterms:title "요하네스 케플러" ;
+    mkl:titleOriginal "Johannes Kepler" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000180 a mkl:DocumentWork ;
+    dcterms:title "오토 노이라트" ;
+    mkl:titleOriginal "Otto Neurath" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000181 a mkl:DocumentWork ;
+    dcterms:title "에즈라 파운드" ;
+    mkl:titleOriginal "Ezra Pound" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000182 a mkl:DocumentWork ;
+    dcterms:title "에밀 베르하렌" ;
+    mkl:titleOriginal "Émile Verhaeren" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000183 a mkl:DocumentWork ;
+    dcterms:title "야스퍼스" ;
+    mkl:titleOriginal "Jaspers" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000184 a mkl:DocumentWork ;
+    dcterms:title "애드거 앨런 포" ;
+    mkl:titleOriginal "Edgar Allan Poe" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000185 a mkl:DocumentWork ;
+    dcterms:title "앙투안 메이예" ;
+    mkl:titleOriginal "Antoine Meillet" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000186 a mkl:DocumentWork ;
+    dcterms:title "알베르 사맹" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000187 a mkl:DocumentWork ;
+    dcterms:title "알베르 모켈" ;
+    mkl:titleOriginal "Albert Mockel" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000188 a mkl:DocumentWork ;
+    dcterms:title "실락원" ;
+    mkl:titleOriginal "Paradise Lost" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1667" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서사시" .
+
+mkl:D000189 a mkl:DocumentWork ;
+    dcterms:title "신곡" ;
+    mkl:titleOriginal "LA COMMEDIA DI DANTE ALIGHIERI" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1321" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서사시" .
+
+mkl:D000190 a mkl:DocumentWork ;
+    dcterms:title "스탕달" ;
+    mkl:titleOriginal "Stendhal" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000191 a mkl:DocumentWork ;
+    dcterms:title "슈발리에" ;
+    mkl:titleOriginal "Chevalier" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000192 a mkl:DocumentWork ;
+    dcterms:title "셸리" ;
+    mkl:titleOriginal "Shelley" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000193 a mkl:DocumentWork ;
+    dcterms:title "셰익스피어" ;
+    mkl:titleOriginal "Shakespeare" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000194 a mkl:DocumentWork ;
+    dcterms:title "셰스토프" ;
+    mkl:titleOriginal "Lev Shestov" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000195 a mkl:DocumentWork ;
+    dcterms:title "세잔" ;
+    mkl:titleOriginal "Cezanne" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000196 a mkl:DocumentWork ;
+    dcterms:title "사티" ;
+    mkl:titleOriginal "Satie" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000197 a mkl:DocumentWork ;
+    dcterms:title "비트켄슈타인" ;
+    mkl:titleOriginal "Wittgenstein" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000198 a mkl:DocumentWork ;
+    dcterms:title "부엘리에" ;
+    mkl:titleOriginal "Bouhélier" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000199 a mkl:DocumentWork ;
+    dcterms:title "시학(부알로)" ;
+    mkl:titleOriginal "L'Art poétique" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1674" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000200 a mkl:DocumentWork ;
+    dcterms:title "뱅자맹 크레미외" ;
+    mkl:titleOriginal "Benjamin Crémieux" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000201 a mkl:DocumentWork ;
+    dcterms:title "바이런" ;
+    mkl:titleOriginal "Byron" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000202 a mkl:DocumentWork ;
+    dcterms:title "모순" ;
+    mkl:titleOriginal "矛盾, 茅盾" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000203 a mkl:DocumentWork ;
+    dcterms:title "모리스 마테를링크" ;
+    mkl:titleOriginal "Maurice Maeterlinck" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000204 a mkl:DocumentWork ;
+    dcterms:title "마호메트" ;
+    mkl:titleOriginal "Mahomet" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000205 a mkl:DocumentWork ;
+    dcterms:title "마티스" ;
+    mkl:titleOriginal "Matisse" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000206 a mkl:DocumentWork ;
+    dcterms:title "필리포 마리네티" ;
+    mkl:titleOriginal "Filippo Marinetti" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000207 a mkl:DocumentWork ;
+    dcterms:title "리암 오플레허티" ;
+    mkl:titleOriginal "Liam O’Flaherty" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000208 a mkl:DocumentWork ;
+    dcterms:title "루이 아라공" ;
+    mkl:titleOriginal "Louis Aragon" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000209 a mkl:DocumentWork ;
+    dcterms:title "루바이야트" ;
+    mkl:titleOriginal "رباعیات خیام" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1859" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D000210 a mkl:DocumentWork ;
+    dcterms:title "루돌프 카르나프" ;
+    mkl:titleOriginal "Rudolf Carnap" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000211 a mkl:DocumentWork ;
+    dcterms:title "러디어드 키플링" ;
+    mkl:titleOriginal "Rudyard Kipling" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000212 a mkl:DocumentWork ;
+    dcterms:title "도스토예프스키" ;
+    mkl:titleOriginal "Достое́вский" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000213 a mkl:DocumentWork ;
+    dcterms:title "단테" ;
+    mkl:titleOriginal "Dante" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000214 a mkl:DocumentWork ;
+    dcterms:title "니콜라스 보듀안" ;
+    mkl:titleOriginal "Nicolas Beauduin" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000215 a mkl:DocumentWork ;
+    dcterms:title "노신" ;
+    mkl:titleOriginal "魯迅" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000216 a mkl:DocumentWork ;
+    dcterms:title "낸시 캐롤" ;
+    mkl:titleOriginal "Nancy Carroll" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000217 a mkl:DocumentWork ;
+    dcterms:title "김동인" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000218 a mkl:DocumentWork ;
+    dcterms:title "귀스타브 칸" ;
+    mkl:titleOriginal "Gustave Kahn" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000220 a mkl:DocumentWork ;
+    dcterms:title "갈릴레오 갈릴레이" ;
+    mkl:titleOriginal "Galileo Galilei" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000221 a mkl:DocumentWork ;
+    dcterms:title "The Theory of Speech and Language" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D000222 a mkl:DocumentWork ;
+    dcterms:title "The Poetic Image" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1947" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000223 a mkl:DocumentWork ;
+    dcterms:title "The Good Companions" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D000224 a mkl:DocumentWork ;
+    dcterms:title "I. A. 리차즈" ;
+    mkl:titleOriginal "I. A. Richards" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000225 a mkl:DocumentWork ;
+    dcterms:title "조선문단" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000226 a mkl:DocumentWork ;
+    dcterms:title "조선시단" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000227 a mkl:DocumentWork ;
+    dcterms:title "폴 엘뤼아르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000228 a mkl:DocumentWork ;
+    dcterms:title "파우스트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "극" .
+
+mkl:D000229 a mkl:DocumentWork ;
+    dcterms:title "밤" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000232 a mkl:DocumentWork ;
+    dcterms:title "제임스 허네커" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000233 a mkl:DocumentWork ;
+    dcterms:title "H. L. 멘켄" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000234 a mkl:DocumentWork ;
+    dcterms:title "T. S. 엘리엇" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000235 a mkl:DocumentWork ;
+    dcterms:title "반 윅 브룩스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000236 a mkl:DocumentWork ;
+    dcterms:title "해리 핸슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000237 a mkl:DocumentWork ;
+    dcterms:title "이사벨 패터슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000238 a mkl:DocumentWork ;
+    dcterms:title "윌리엄 소스킨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000239 a mkl:DocumentWork ;
+    dcterms:title "헨리 해즐릿" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000240 a mkl:DocumentWork ;
+    dcterms:title "조셉 우드 크러치" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000241 a mkl:DocumentWork ;
+    dcterms:title "엘머 데이비스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000242 a mkl:DocumentWork ;
+    dcterms:title "노먼 토머스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000243 a mkl:DocumentWork ;
+    dcterms:title "모던 먼슬리" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000244 a mkl:DocumentWork ;
+    dcterms:title "헨리 세이델 캔비" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000245 a mkl:DocumentWork ;
+    dcterms:title "M. R. 워너" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000246 a mkl:DocumentWork ;
+    dcterms:title "잃어버린 시간을 찾아서" ;
+    mkl:titleOriginal "À la recherche du temps perdu" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000247 a mkl:DocumentWork ;
+    dcterms:title "V. F. 캘버튼" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000250 a mkl:DocumentWork ;
+    dcterms:title "표본실의 청개구리" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000252 a mkl:DocumentWork ;
+    dcterms:title "장자크 루소" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000253 a mkl:DocumentWork ;
+    dcterms:title "미하일 레르몬토프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000254 a mkl:DocumentWork ;
+    dcterms:title "단종애사" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000255 a mkl:DocumentWork ;
+    dcterms:title "처녀의 화환" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000256 a mkl:DocumentWork ;
+    dcterms:title "영원의 몽상" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000257 a mkl:DocumentWork ;
+    dcterms:title "승방비곡" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000258 a mkl:DocumentWork ;
+    dcterms:title "향원염사" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000259 a mkl:DocumentWork ;
+    dcterms:title "레몽 라디게" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000261 a mkl:DocumentWork ;
+    dcterms:title "이태준" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000262 a mkl:DocumentWork ;
+    dcterms:title "에밀 졸라" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000263 a mkl:DocumentWork ;
+    dcterms:title "귀스타브 플로베르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000264 a mkl:DocumentWork ;
+    dcterms:title "안톤 체호프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000265 a mkl:DocumentWork ;
+    dcterms:title "무기와 인간" ;
+    mkl:titleOriginal "Arms and the Man" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "극" .
+
+mkl:D000266 a mkl:DocumentWork ;
+    dcterms:title "트리스탕 차라" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000267 a mkl:DocumentWork ;
+    dcterms:title "리처드 올딩턴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000268 a mkl:DocumentWork ;
+    dcterms:title "필리프 수포" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000269 a mkl:DocumentWork ;
+    dcterms:title "백철" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000270 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/files/73827/73827-h/73827-h.htm?utm_source=chatgpt.com> ;
+    dcterms:title "문학비평의 원리" ;
+    mkl:titleOriginal "Principles of Literary Criticism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론" .
+
+mkl:D000271 a mkl:DocumentWork ;
+    dcterms:title "로맹 롤랑" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000272 a mkl:DocumentWork ;
+    dcterms:title "권구현" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000273 a mkl:DocumentWork ;
+    dcterms:title "모윤숙" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000274 a mkl:DocumentWork ;
+    dcterms:title "김억" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000275 a mkl:DocumentWork ;
+    dcterms:title "김해강" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000276 a mkl:DocumentWork ;
+    dcterms:title "알렉산드르 보그다노프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000277 a mkl:DocumentWork ;
+    dcterms:title "아리스토텔레스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000278 a mkl:DocumentWork ;
+    dcterms:title "E. E. 커밍스" ;
+    mkl:titleOriginal "E.E.Cummings" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000279 a mkl:DocumentWork ;
+    dcterms:title "알프레드 드 뮈세" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000280 a mkl:DocumentWork ;
+    dcterms:title "앙리 브레몽" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000281 a mkl:DocumentWork ;
+    dcterms:title "윈덤 루이스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000315 a mkl:DocumentWork ;
+    dcterms:title "빌헬름 마이스터의 수업시대" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000335 a mkl:DocumentWork ;
+    dcterms:title "파운드 시선집" ;
+    mkl:titleOriginal "Selected Poems(Ezra Pound)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000336 a mkl:DocumentWork ;
+    dcterms:title "정지용" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000337 a mkl:DocumentWork ;
+    dcterms:title "박태원" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000338 a mkl:DocumentWork ;
+    dcterms:title "이상" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000339 a mkl:DocumentWork ;
+    dcterms:title "백석" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000348 a mkl:DocumentWork ;
+    dcterms:title "춘향전" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "고전소설" .
+
+mkl:D000349 a mkl:DocumentWork ;
+    dcterms:title "일본서기" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "역사서" .
+
+mkl:D000350 a mkl:DocumentWork ;
+    dcterms:title "시학(잡지)" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000351 a mkl:DocumentWork ;
+    dcterms:title "시건설" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000352 a mkl:DocumentWork ;
+    dcterms:title "장만영" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000353 a mkl:DocumentWork ;
+    dcterms:title "오스카 와일드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000359 a mkl:DocumentWork ;
+    dcterms:title "삼사문학" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934~1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000360 a mkl:DocumentWork ;
+    dcterms:title "이시우" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000361 a mkl:DocumentWork ;
+    dcterms:title "김광균" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000362 a mkl:DocumentWork ;
+    dcterms:title "김조규" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000363 a mkl:DocumentWork ;
+    dcterms:title "민병균" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000364 a mkl:DocumentWork ;
+    dcterms:title "김현승" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000365 a mkl:DocumentWork ;
+    dcterms:title "임화" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000367 a mkl:DocumentWork ;
+    dcterms:title "신석정" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000379 a mkl:DocumentWork ;
+    dcterms:title "삼천리" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1929~1942" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000380 a mkl:DocumentWork ;
+    dcterms:title "이광수" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000381 a mkl:DocumentWork ;
+    dcterms:title "주요한" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000382 a mkl:DocumentWork ;
+    dcterms:title "박종화" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000383 a mkl:DocumentWork ;
+    dcterms:title "김동환" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000384 a mkl:DocumentWork ;
+    dcterms:title "김소월" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000386 a mkl:DocumentWork ;
+    dcterms:title "국경의 밤" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000388 a mkl:DocumentWork ;
+    dcterms:title "금잔디" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000389 a mkl:DocumentWork ;
+    dcterms:title "조벽암" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000390 a mkl:DocumentWork ;
+    dcterms:title "노천명" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000391 a mkl:DocumentWork ;
+    dcterms:title "주수원" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000392 a mkl:DocumentWork ;
+    dcterms:title "오장환" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000393 a mkl:DocumentWork ;
+    dcterms:title "장 콕토" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000395 a mkl:DocumentWork ;
+    dcterms:title "쥘 로맹" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000396 a mkl:DocumentWork ;
+    dcterms:title "김창술" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000397 a mkl:DocumentWork ;
+    dcterms:title "이흡" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000398 a mkl:DocumentWork ;
+    dcterms:title "양주동" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000399 a mkl:DocumentWork ;
+    dcterms:title "정인섭" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000400 a mkl:DocumentWork ;
+    dcterms:title "김상용" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000401 a mkl:DocumentWork ;
+    dcterms:title "알프레드 테니슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000402 a mkl:DocumentWork ;
+    dcterms:title "로버트 브라우닝" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000403 a mkl:DocumentWork ;
+    dcterms:title "라빈드라나트 타고르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000404 a mkl:DocumentWork ;
+    dcterms:title "빅토르 위고" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000405 a mkl:DocumentWork ;
+    dcterms:title "앙드레 브르통" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000407 a mkl:DocumentWork ;
+    dcterms:title "조선중앙일보" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000411 a mkl:DocumentWork ;
+    dcterms:title "조선일보" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000412 a mkl:DocumentWork ;
+    dcterms:title "동아일보" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000413 a mkl:DocumentWork ;
+    dcterms:title "매일신보" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000414 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/in.ernet.dli.2015.458777/2015.458777.Literary-Essays_djvu.txt?utm_source=chatgpt.com> ;
+    dcterms:title "어떻게 읽을 것인가" ;
+    mkl:titleOriginal "How to Read" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000415 a mkl:DocumentWork ;
+    mkl:link <https://dokumen.pub/walt-whitman-among-the-french-poet-and-myth-course-booknbsped-9781400854547.html#:~:text=carte%20du%20monde%2C%20Rayent%20les%20peuples%20a,the%20late%20nineteenth%20and%20early%20twentieth%20centuries.> ;
+    dcterms:title "휘트먼에 대한 대답" ;
+    mkl:titleOriginal "La Réponse à Whitman" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000416 a mkl:DocumentWork ;
+    dcterms:title "싱클레어 루이스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000417 a mkl:DocumentWork ;
+    dcterms:title "조지 버나드 쇼" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000418 a mkl:DocumentWork ;
+    dcterms:title "구절과 시" ;
+    mkl:titleOriginal "Stances et Poèmes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1865" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000419 a mkl:DocumentWork ;
+    dcterms:title "고독" ;
+    mkl:titleOriginal "Les Solitudes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1869" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000420 a mkl:DocumentWork ;
+    dcterms:title "헛된 상냥함" ;
+    mkl:titleOriginal "Les Vaines Tendresses" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1875" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000421 a mkl:DocumentWork ;
+    dcterms:title "정의" ;
+    mkl:titleOriginal "La Justice" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1878" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000422 a mkl:DocumentWork ;
+    dcterms:title "행복" ;
+    mkl:titleOriginal "Le Bonheur" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1888" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000423 a mkl:DocumentWork ;
+    dcterms:title "목신의 오후" ;
+    mkl:titleOriginal "L'après-midi d'un faune" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1876" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000424 a mkl:DocumentWork ;
+    dcterms:title "붕괴" ;
+    mkl:titleOriginal "Les Débâcles" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1888" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000425 a mkl:DocumentWork ;
+    dcterms:title "운문 예술에 대한 고찰" ;
+    mkl:titleOriginal "Réflexions sur l'art des vers" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1892" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000426 a mkl:DocumentWork ;
+    dcterms:title "과학의 신용" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000427 a mkl:DocumentWork ;
+    dcterms:title "로마사" ;
+    mkl:titleOriginal "Römische Geschichte" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1854~1856" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "역사서" .
+
+mkl:D000428 a mkl:DocumentWork ;
+    dcterms:title "신뇌베 솔바켄" ;
+    mkl:titleOriginal "Synnøve Solbakken" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1857" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000429 a mkl:DocumentWork ;
+    dcterms:title "아르네" ;
+    mkl:titleOriginal "Arne" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1859" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000430 a mkl:DocumentWork ;
+    dcterms:title "행복한 소년" ;
+    mkl:titleOriginal "En glad gut" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1860" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000431 a mkl:DocumentWork ;
+    dcterms:title "어머니의 손" ;
+    mkl:titleOriginal "Mors hænder" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1892" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000432 a mkl:DocumentWork ;
+    dcterms:title "신의 길" ;
+    mkl:titleOriginal "På Guds veje" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000433 a mkl:DocumentWork ;
+    dcterms:title "현명한 크누트" ;
+    mkl:titleOriginal "Vis-Knut" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1878" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000434 a mkl:DocumentWork ;
+    dcterms:title "결혼행진곡" ;
+    mkl:titleOriginal "Brude-Slaatten" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1872" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000435 a mkl:DocumentWork ;
+    dcterms:title "장갑" ;
+    mkl:titleOriginal "En hanske" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1883" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000436 a mkl:DocumentWork ;
+    dcterms:title "편집자" ;
+    mkl:titleOriginal "Redaktøren" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1875" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000437 a mkl:DocumentWork ;
+    dcterms:title "파산" ;
+    mkl:titleOriginal "En fallit" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1875" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000438 a mkl:DocumentWork ;
+    dcterms:title "왕" ;
+    mkl:titleOriginal "Kongen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1877" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000439 a mkl:DocumentWork ;
+    dcterms:title "헨리크 입센" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000440 a mkl:DocumentWork ;
+    dcterms:title "게오르그 브라네스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000441 a mkl:DocumentWork ;
+    dcterms:title "에드먼드 고스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000456 a mkl:DocumentWork ;
+    dcterms:title "미레유" ;
+    mkl:titleOriginal "Mirèio" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1859" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000457 a mkl:DocumentWork ;
+    dcterms:title "펠리브리주의 보물" ;
+    mkl:titleOriginal "Lou Tresor dóu Felibrige" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1878" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "사전" .
+
+mkl:D000458 a mkl:DocumentWork ;
+    dcterms:title "복수자의 아내" ;
+    mkl:titleOriginal "La esposa del vengador" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1874" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000459 a mkl:DocumentWork ;
+    dcterms:title "라벤나의 검투사" ;
+    mkl:titleOriginal "El gladiador de Rávena" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1876" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000460 a mkl:DocumentWork ;
+    dcterms:title "돈 후안의 아들" ;
+    mkl:titleOriginal "El hijo de Don Juan" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1892" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000461 a mkl:DocumentWork ;
+    dcterms:title "마리아나" ;
+    mkl:titleOriginal "Mariana" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000462 a mkl:DocumentWork ;
+    dcterms:title "유령" ;
+    mkl:titleOriginal "Gengangere" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1881" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000463 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/1897theatricalwo00archuoft/1897theatricalwo00archuoft_djvu.txt> ;
+    dcterms:title "연극의 세계" ;
+    mkl:titleOriginal "The theatrical \"World\" for 1893-[1897]" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1893~1897" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000464 a mkl:DocumentWork ;
+    dcterms:title "불과 검" ;
+    mkl:titleOriginal "Ogniem i mieczem" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1884" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000465 a mkl:DocumentWork ;
+    dcterms:title "대홍수" ;
+    mkl:titleOriginal "Potop" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1886" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000466 a mkl:DocumentWork ;
+    dcterms:title "판 보워디요프스키" ;
+    mkl:titleOriginal "Pan Wołodyjowski" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1888" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000467 a mkl:DocumentWork ;
+    dcterms:title "교리 없이" ;
+    mkl:titleOriginal "Bez dogmatu" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000468 a mkl:DocumentWork ;
+    dcterms:title "포와니에츠키 가족" ;
+    mkl:titleOriginal "Rodzina Połanieckich" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1894" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000469 a mkl:DocumentWork ;
+    dcterms:title "쿠오 바디스" ;
+    mkl:titleOriginal "Quo Vadis" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1895" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000470 a mkl:DocumentWork ;
+    dcterms:title "황금의 땅에서" ;
+    mkl:titleOriginal "W krainie złota" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1880~1881" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000471 a mkl:DocumentWork ;
+    dcterms:title "사막과 황야에서" ;
+    mkl:titleOriginal "W pustyni i w puszczy" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1911" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000472 a mkl:DocumentWork ;
+    dcterms:title "빛나는 해안에서" ;
+    mkl:titleOriginal "Na jasnym brzegu" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1897" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000473 a mkl:DocumentWork ;
+    dcterms:title "사픽스와 알카익스" ;
+    mkl:titleOriginal "Odi barbare" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000474 a mkl:DocumentWork ;
+    dcterms:title "시칠리아와 그 혁명" ;
+    mkl:titleOriginal "Sicilia e la rivoluzione" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1860" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000475 a mkl:DocumentWork ;
+    dcterms:title "경중 시집" ;
+    mkl:titleOriginal "Levia Gravia" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1881" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000476 a mkl:DocumentWork ;
+    dcterms:title "새로운 운율" ;
+    mkl:titleOriginal "Rime nuove" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1887" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000477 a mkl:DocumentWork ;
+    dcterms:title "사탄 찬가" ;
+    mkl:titleOriginal "Inno a Satana" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1863" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000478 a mkl:DocumentWork ;
+    dcterms:title "가브리엘레 단눈치오" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000479 a mkl:DocumentWork ;
+    dcterms:title "군사신보" ;
+    mkl:titleOriginal "The Military Gazette" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000480 a mkl:DocumentWork ;
+    dcterms:title "선구자" ;
+    mkl:titleOriginal "The Pioneer" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000481 a mkl:DocumentWork ;
+    dcterms:title "그 날의 작업" ;
+    mkl:titleOriginal "The Day's Work" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1898" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000482 a mkl:DocumentWork ;
+    dcterms:title "생의 핸디캡" ;
+    mkl:titleOriginal "Life's Handicap" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000483 a mkl:DocumentWork ;
+    dcterms:title "킴" ;
+    mkl:titleOriginal "Kim" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1901" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000484 a mkl:DocumentWork ;
+    dcterms:title "세 병사" ;
+    mkl:titleOriginal "Soldiers Three" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1888" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000485 a mkl:DocumentWork ;
+    dcterms:title "산중야화" ;
+    mkl:titleOriginal "Plain Tales from the Hills" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1887" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000486 a mkl:DocumentWork ;
+    dcterms:title "정글 북" ;
+    mkl:titleOriginal "The Jungle Book" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1894" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000487 a mkl:DocumentWork ;
+    dcterms:title "정글 북 2" ;
+    mkl:titleOriginal "The Second Jungle Book" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1895" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설집" .
+
+mkl:D000488 a mkl:DocumentWork ;
+    dcterms:title "분대소가" ;
+    mkl:titleOriginal "Departmental Ditties" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1886" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000489 a mkl:DocumentWork ;
+    dcterms:title "병사의 노래" ;
+    mkl:titleOriginal "Barrack-Room Ballads" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1890" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000490 a mkl:DocumentWork ;
+    dcterms:title "7대양" ;
+    mkl:titleOriginal "The Seven Seas" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1896" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000491 a mkl:DocumentWork ;
+    dcterms:title "죽은 왕" ;
+    mkl:titleOriginal "The Dead King" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000492 a mkl:DocumentWork ;
+    dcterms:title "키플링 시집" ;
+    mkl:titleOriginal "Collected Verse" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000495 a mkl:DocumentWork ;
+    dcterms:title "헤르만 바르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000496 a mkl:DocumentWork ;
+    dcterms:title "W. B. 예이츠" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000497 a mkl:DocumentWork ;
+    dcterms:title "에드몽 드 공쿠르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000498 a mkl:DocumentWork ;
+    dcterms:title "쥘 드 공쿠르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000499 a mkl:DocumentWork ;
+    dcterms:title "막시밀리안 하르덴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000500 a mkl:DocumentWork ;
+    dcterms:title "테오도르 볼프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000501 a mkl:DocumentWork ;
+    dcterms:title "오토 브람" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000502 a mkl:DocumentWork ;
+    dcterms:title "오스발트 슈펭글러" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000503 a mkl:DocumentWork ;
+    dcterms:title "옥타브 미르보" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000504 a mkl:DocumentWork ;
+    dcterms:title "런던 타임스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "신문" .
+
+mkl:D000505 a mkl:DocumentWork ;
+    dcterms:title "현대 기본 개념의 역사와 비판" ;
+    mkl:titleOriginal "Die Grundbegriffe der Gegenwart" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1878" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000506 a mkl:DocumentWork ;
+    dcterms:title "정신적 삶의 철학 입문" ;
+    mkl:titleOriginal "Einführung in die Philosophie der Geisteslebens" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1908" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000507 a mkl:DocumentWork ;
+    dcterms:title "근대철학사에 대한 기고" ;
+    mkl:titleOriginal "Beiträge zur Geschichte der neueren Philosophie" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1886" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000508 a mkl:DocumentWork ;
+    dcterms:title "대사상가의 인생관" ;
+    mkl:titleOriginal "Die Lebensanschauungen der großen Denker" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1890" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000509 a mkl:DocumentWork ;
+    dcterms:title "새로운 인생관의 기본선들" ;
+    mkl:titleOriginal "Grundlinien einer neuen Lebensanschauung" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000510 a mkl:DocumentWork ;
+    mkl:link <https://dn790008.ca.archive.org/0/items/christianitynewi00euckuoft/christianitynewi00euckuoft.pdf> ;
+    dcterms:title "현대 종교철학의 주요 문제들" ;
+    mkl:titleOriginal "Hauptprobleme der Religionsphilosophie der Gegenwart" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문(철학)" .
+
+mkl:D000511 a mkl:DocumentWork ;
+    dcterms:title "오이켄과 베르그송" ;
+    mkl:titleOriginal "Eucken and Bergson, their siginificance for Christian thought" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1912" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000512 a mkl:DocumentWork ;
+    dcterms:title "일리아스" ;
+    mkl:titleOriginal "Iliad" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서사시" .
+
+mkl:D000513 a mkl:DocumentWork ;
+    dcterms:title "예스타 베를링 이야기" ;
+    mkl:titleOriginal "Gösta Berlings saga" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000514 a mkl:DocumentWork ;
+    dcterms:title "예루살렘" ;
+    mkl:titleOriginal "Jerusalem" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1901~1902" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000515 a mkl:DocumentWork ;
+    dcterms:title "포르투갈 황제" ;
+    mkl:titleOriginal "Kejsaren av Portugallien" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000516 a mkl:DocumentWork ;
+    dcterms:title "지주댁 이야기" ;
+    mkl:titleOriginal "En herrgårdssägen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1899" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000517 a mkl:DocumentWork ;
+    dcterms:title "닐스의 모험" ;
+    mkl:titleOriginal "Nils Holgerssons underbara resa genom Sverige" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1906" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "동화" .
+
+mkl:D000518 a mkl:DocumentWork ;
+    dcterms:title "샐러맨더" ;
+    mkl:titleOriginal "Der Salamander" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1867" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000519 a mkl:DocumentWork ;
+    dcterms:title "트레비조의 자수 놓는 여인" ;
+    mkl:titleOriginal "Die Stickerin von Treviso" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1869" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000520 a mkl:DocumentWork ;
+    dcterms:title "안드레아 델핀" ;
+    mkl:titleOriginal "Andrea Delfin" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1862" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000521 a mkl:DocumentWork ;
+    dcterms:title "라라비아타" ;
+    mkl:titleOriginal "L'Arrabbiata" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1853" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000522 a mkl:DocumentWork ;
+    dcterms:title "19세기의 창조적 정신들" ;
+    mkl:titleOriginal "Creative Spirits of the Nineteenth Century" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000523 a mkl:DocumentWork ;
+    dcterms:title "말렌 공주" ;
+    mkl:titleOriginal "La Princesse Maleine" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000524 a mkl:DocumentWork ;
+    dcterms:title "펠레아스와 멜리장드" ;
+    mkl:titleOriginal "Pelléas et Mélisande" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1892" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000525 a mkl:DocumentWork ;
+    dcterms:title "맹인들" ;
+    mkl:titleOriginal "Les Aveugles" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1890" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000526 a mkl:DocumentWork ;
+    dcterms:title "틈입자" ;
+    mkl:titleOriginal "L'Intruse" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1890" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000527 a mkl:DocumentWork ;
+    dcterms:title "일곱 공주" ;
+    mkl:titleOriginal "Les Sept Princesses" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000528 a mkl:DocumentWork ;
+    dcterms:title "알라딘과 팔로미드" ;
+    mkl:titleOriginal "Alladine et Palomides" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1894" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000529 a mkl:DocumentWork ;
+    dcterms:title "탱타질의 죽음" ;
+    mkl:titleOriginal "La Mort de Tintagiles" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1894" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000530 a mkl:DocumentWork ;
+    dcterms:title "모나 바나" ;
+    mkl:titleOriginal "Monna Vanna" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1902" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000531 a mkl:DocumentWork ;
+    dcterms:title "조와젤" ;
+    mkl:titleOriginal "Joyzelle" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1903" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000532 a mkl:DocumentWork ;
+    dcterms:title "파랑새" ;
+    mkl:titleOriginal "L'Oiseau bleu" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1909" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000533 a mkl:DocumentWork ;
+    dcterms:title "마리 마들렌" ;
+    mkl:titleOriginal "Marie-Magdeleine" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000534 a mkl:DocumentWork ;
+    dcterms:title "수녀 베아트리스" ;
+    mkl:titleOriginal "Sœur Béatrice" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1901" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000535 a mkl:DocumentWork ;
+    dcterms:title "내부" ;
+    mkl:titleOriginal "Intérieur" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1894" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000536 a mkl:DocumentWork ;
+    dcterms:title "온실(시집)" ;
+    mkl:titleOriginal "Serres chaudes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000537 a mkl:DocumentWork ;
+    dcterms:title "빈자의 보물" ;
+    mkl:titleOriginal "Le Trésor des humbles" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1896" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "수필집" .
+
+mkl:D000538 a mkl:DocumentWork ;
+    dcterms:title "매장된 사원" ;
+    mkl:titleOriginal "Le Temple enseveli" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000539 a mkl:DocumentWork ;
+    dcterms:title "에르나니" ;
+    mkl:titleOriginal "Hernani" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1830" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000540 a mkl:DocumentWork ;
+    dcterms:title "해 뜨기 전" ;
+    mkl:titleOriginal "Vor Sonnenaufgang" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000541 a mkl:DocumentWork ;
+    dcterms:title "평화제" ;
+    mkl:titleOriginal "Das Friedensfest" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000542 a mkl:DocumentWork ;
+    dcterms:title "외로운 사람들" ;
+    mkl:titleOriginal "Einsame Menschen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1890" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000543 a mkl:DocumentWork ;
+    dcterms:title "직조공들" ;
+    mkl:titleOriginal "Die Weber" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1892" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000544 a mkl:DocumentWork ;
+    dcterms:title "한넬레의 승천" ;
+    mkl:titleOriginal "Hanneles Himmelfahrt" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1893" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000545 a mkl:DocumentWork ;
+    dcterms:title "그리고 피파는 춤춘다" ;
+    mkl:titleOriginal "Und Pippa tanzt!" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1906" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000546 a mkl:DocumentWork ;
+    dcterms:title "침종" ;
+    mkl:titleOriginal "Die versunkene Glocke" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1897" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000547 a mkl:DocumentWork ;
+    dcterms:title "하얀 구원자" ;
+    mkl:titleOriginal "Der weiße Heiland" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000548 a mkl:DocumentWork ;
+    dcterms:title "맥시밀리안제의 구혼행" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000549 a mkl:DocumentWork ;
+    dcterms:title "벨란트" ;
+    mkl:titleOriginal "Veland" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000550 a mkl:DocumentWork ;
+    dcterms:title "정원사" ;
+    mkl:titleOriginal "The Gardener" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000551 a mkl:DocumentWork ;
+    dcterms:title "기탄잘리" ;
+    mkl:titleOriginal "Gitanjali" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1910" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000552 a mkl:DocumentWork ;
+    dcterms:title "사다나: 삶의 실현" ;
+    mkl:titleOriginal "Sadhana: The Realisation of Life" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000553 a mkl:DocumentWork ;
+    dcterms:title "어두운 방의 왕" ;
+    mkl:titleOriginal "Raja" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1910" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000554 a mkl:DocumentWork ;
+    dcterms:title "우체국" ;
+    mkl:titleOriginal "Dak Ghar" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1912" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000555 a mkl:DocumentWork ;
+    dcterms:title "치트라" ;
+    mkl:titleOriginal "Chitra" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000556 a mkl:DocumentWork ;
+    dcterms:title "초승달" ;
+    mkl:titleOriginal "The Crescent Moon" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000557 a mkl:DocumentWork ;
+    dcterms:title "당통" ;
+    mkl:titleOriginal "Danton" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1900" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000558 a mkl:DocumentWork ;
+    dcterms:title "생 루이" ;
+    mkl:titleOriginal "Saint-Louis" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1897" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000559 a mkl:DocumentWork ;
+    dcterms:title "이성의 승리" ;
+    mkl:titleOriginal "Le Triomphe de la raison" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1899" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000560 a mkl:DocumentWork ;
+    dcterms:title "늑대들" ;
+    mkl:titleOriginal "Les loups" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1898" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000561 a mkl:DocumentWork ;
+    dcterms:title "민중극론" ;
+    mkl:titleOriginal "Le théâtre de peuple" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1903" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000564 a mkl:DocumentWork ;
+    dcterms:title "20세기의 신화" ;
+    mkl:titleOriginal "Der Mythus des 20.Jahrhunderts" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000565 a mkl:DocumentWork ;
+    dcterms:title "J. D. 베레스포드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000566 a mkl:DocumentWork ;
+    dcterms:title "The Last Train" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000569 a mkl:DocumentWork ;
+    dcterms:title "가톨릭청년" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000570 a mkl:DocumentWork ;
+    dcterms:title "갈대 속의 바람" ;
+    mkl:titleOriginal "The Wind Among the Reeds" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1899" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000572 a mkl:DocumentWork ;
+    dcterms:title "급행열차" ;
+    mkl:titleOriginal "The Express" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000573 a mkl:DocumentWork ;
+    dcterms:title "김동명" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000574 a mkl:DocumentWork ;
+    dcterms:title "돈키호테" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D000575 a mkl:DocumentWork ;
+    dcterms:title "두보" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000576 a mkl:DocumentWork ;
+    dcterms:title "라오콘" ;
+    mkl:titleOriginal "Laokoon" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000577 a mkl:DocumentWork ;
+    dcterms:title "로버트 브리지스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000578 a mkl:DocumentWork ;
+    dcterms:title "막스 셸러" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000579 a mkl:DocumentWork ;
+    dcterms:title "박용철" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000580 a mkl:DocumentWork ;
+    dcterms:title "박재륜" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000581 a mkl:DocumentWork ;
+    dcterms:title "박팔양" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000582 a mkl:DocumentWork ;
+    dcterms:title "샤를 보들레르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000583 a mkl:DocumentWork ;
+    dcterms:title "비잔티움으로의 항해" ;
+    mkl:titleOriginal "Sailing to Byzantium" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1927" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000586 a mkl:DocumentWork ;
+    dcterms:title "속 신문학사" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1940.02.02.~1940.05.10." ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000587 a mkl:DocumentWork ;
+    dcterms:title "스티븐 제임스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000588 a mkl:DocumentWork ;
+    mkl:link <https://www.scribd.com/document/399716363/Time-and-Western-Man-Wyndham-Lewis> ;
+    dcterms:title "시간과 서양인" ;
+    mkl:titleOriginal "Time and Western Man" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1927" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000590 a mkl:DocumentWork ;
+    dcterms:title "시집(매튜 아놀드)" ;
+    mkl:titleOriginal "Poems" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1853" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000591 a mkl:DocumentWork ;
+    dcterms:title "신여성" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000593 a mkl:DocumentWork ;
+    dcterms:title "아직 촛불을 켤 때가 아닙니다" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000594 a mkl:DocumentWork ;
+    dcterms:title "액티브 앤솔로지" ;
+    mkl:titleOriginal "Active Anthology" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000595 a mkl:DocumentWork ;
+    dcterms:title "에디스 시트웰" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000598 a mkl:DocumentWork ;
+    dcterms:title "이미지스트들" ;
+    mkl:titleOriginal "Des Imagistes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000599 a mkl:DocumentWork ;
+    dcterms:title "이백" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000600 a mkl:DocumentWork ;
+    dcterms:title "정약용" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000601 a mkl:DocumentWork ;
+    dcterms:title "조선지광" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000602 a mkl:DocumentWork ;
+    dcterms:title "조영출" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000603 a mkl:DocumentWork ;
+    dcterms:title "지그문트 프로이트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000604 a mkl:DocumentWork ;
+    dcterms:title "탁상수" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000607 a mkl:DocumentWork ;
+    dcterms:title "현대시의 형식" ;
+    mkl:titleOriginal "Form in Modern Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "논문" .
+
+mkl:D000609 a mkl:DocumentWork ;
+    dcterms:title "제라드 맨리 홉킨스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000610 a mkl:DocumentWork ;
+    dcterms:title "로트레아몽" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000611 a mkl:DocumentWork ;
+    dcterms:title "거트루드 스타인" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000612 a mkl:DocumentWork ;
+    dcterms:title "에이미 로웰" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000613 a mkl:DocumentWork ;
+    dcterms:title "도로시 리차드슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000654 a mkl:DocumentWork ;
+    dcterms:title "W. H. 오든" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000655 a mkl:DocumentWork ;
+    dcterms:title "거짓의 쇠락" ;
+    mkl:titleOriginal "The Decay of Lying" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1889" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이" .
+
+mkl:D000656 a mkl:DocumentWork ;
+    dcterms:title "국가론" ;
+    mkl:titleOriginal "The Republic" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000658 a mkl:DocumentWork ;
+    dcterms:title "기욤 아폴리네르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000659 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Dosto%C3%AFevsky_(Gide)/Conf%C3%A9rences/VI> ;
+    dcterms:title "도스토예프스키(지드)" ;
+    mkl:titleOriginal "Dostoïevsky" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000660 a mkl:DocumentWork ;
+    dcterms:title "라몽 페르난데스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000661 a mkl:DocumentWork ;
+    dcterms:title "막스 베버" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000662 a mkl:DocumentWork ;
+    dcterms:title "비가 내린다" ;
+    mkl:titleOriginal "Il pleut" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1916" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000663 a mkl:DocumentWork ;
+    dcterms:title "사쉐비얼 시트웰" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000664 a mkl:DocumentWork ;
+    dcterms:title "사포" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000665 a mkl:DocumentWork ;
+    dcterms:title "스티븐 스펜더" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000666 a mkl:DocumentWork ;
+    dcterms:title "시법" ;
+    mkl:titleOriginal "Ars Poetica" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1926" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D000667 a mkl:DocumentWork ;
+    mkl:link <https://web.english.upenn.edu/~cavitch/pdf-library/Poe_Poetic_Principle.pdf> ;
+    dcterms:title "시적 원리" ;
+    mkl:titleOriginal "The Poetic Principle" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1850" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000668 a mkl:DocumentWork ;
+    dcterms:title "알렉산더 포프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000669 a mkl:DocumentWork ;
+    mkl:link <https://monoskop.org/images/3/3e/ABC_1924-1928.pdf> ;
+    dcterms:title "어째서 우리들의 기계는 아름다운가?" ;
+    mkl:titleOriginal "Warum sind unsere Maschinen schön?" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "선언" .
+
+mkl:D000670 a mkl:DocumentWork ;
+    mkl:link <https://monoskop.org/images/3/3e/ABC_1924-1928.pdf> ;
+    dcterms:title "ABC 건축을 위한 기여 3/4" ;
+    mkl:titleOriginal "ABC Beiträge zum Bauen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000671 a mkl:DocumentWork ;
+    mkl:link <https://babel.hathitrust.org/cgi/pt?id=uc1.$b683832> ;
+    dcterms:title "영시의 단계들" ;
+    mkl:titleOriginal "Phases of English Poetry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000672 a mkl:DocumentWork ;
+    dcterms:title "오스버트 시트웰" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000673 a mkl:DocumentWork ;
+    dcterms:title "윌리엄 블레이크" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000674 a mkl:DocumentWork ;
+    dcterms:title "제임스 조이스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000675 a mkl:DocumentWork ;
+    dcterms:title "토머스 드 퀸시" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000676 a mkl:DocumentWork ;
+    dcterms:title "페르낭 레제" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000677 a mkl:DocumentWork ;
+    dcterms:title "프랑수아 비용" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000684 a mkl:DocumentWork ;
+    dcterms:title "최정희" ;
+    dcterms:language "국내" .
+
+mkl:D000685 a mkl:DocumentWork ;
+    dcterms:title "강경애" ;
+    dcterms:language "국내" .
+
+mkl:D000686 a mkl:DocumentWork ;
+    dcterms:title "김오남" ;
+    dcterms:language "국내" .
+
+mkl:D000705 a mkl:DocumentWork ;
+    mkl:link <https://www.scribd.com/document/743595889/Jean-Cocteau-Essai-de-critique-indirecte> ;
+    dcterms:title "간접적 비평 에세이" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000706 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/articles/69477/romanticism-and-classicism> ;
+    dcterms:title "낭만주의와 고전주의" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000707 a mkl:DocumentWork ;
+    mkl:link <https://www.poetikhars.com/wikihars/lib/exe/fetch.php/pound_ezra_-_abc_of_reading_0811201511.pdf> ;
+    dcterms:title "독서의 ABC" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000708 a mkl:DocumentWork ;
+    dcterms:title "발자크" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000709 a mkl:DocumentWork ;
+    dcterms:title "시어도어 드라이저" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000710 a mkl:DocumentWork ;
+    dcterms:title "시의 비참" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000711 a mkl:DocumentWork ;
+    dcterms:title "장 폴랑" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000712 a mkl:DocumentWork ;
+    dcterms:title "꿈의 해석" ;
+    mkl:titleOriginal "Die Traumdeutung" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1899" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D000713 a mkl:DocumentWork ;
+    dcterms:title "정신분석 강의" ;
+    mkl:titleOriginal "Einführung in die Psychoanalyse" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D000714 a mkl:DocumentWork ;
+    dcterms:title "Surrealism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1936" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D000715 a mkl:DocumentWork ;
+    dcterms:title "참한 인간" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000716 a mkl:DocumentWork ;
+    dcterms:title "Psycho-Analysis and Its Derivatives" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D000717 a mkl:DocumentWork ;
+    dcterms:title "Les Ardoises du toit" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1918" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D000718 a mkl:DocumentWork ;
+    mkl:link <https://poemesfrancais.com/glacon-dans-lair/> ;
+    dcterms:title "Glaçon dans l’air" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1918" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000719 a mkl:DocumentWork ;
+    mkl:link <https://theanarchistlibrary.org/library/andre-breton-manifesto-of-surrealism> ;
+    dcterms:title "초현실주의 선언" ;
+    mkl:titleOriginal "Manifeste du surréalisme" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "비평" .
+
+mkl:D000720 a mkl:DocumentWork ;
+    mkl:link <https://www.academia.edu/24904502/Herrera_Petere_Jos%C3%A9_Guerra_viva_edici%C3%B3n_cr%C3%ADtica_de_Guillermo_Gin%C3%A9s_Ramiro_Madrid_Escolar_y_Mayo_2016> ;
+    dcterms:title "Contra el frío en la sierra" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1938" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D000721 a mkl:DocumentWork ;
+    mkl:link <https://pl.wikisource.org/wiki/Pan_Tadeusz_(wyd._1834)/ca%C5%82o%C5%9B%C4%87> ;
+    dcterms:title "판 타데우시" ;
+    mkl:titleOriginal "Pan Tadeusz" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1834" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D000722 a mkl:DocumentWork ;
+    dcterms:title "페어스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000723 a mkl:DocumentWork ;
+    dcterms:title "우리시의 방향" ;
+    dcterms:language "국내" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D000726 a mkl:DocumentWork ;
+    dcterms:title "Guerra viva" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1938" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D000738 a mkl:DocumentWork ;
+    dcterms:title "윤곤강" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000739 a mkl:DocumentWork ;
+    dcterms:title "이용악" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000740 a mkl:DocumentWork ;
+    dcterms:title "김상훈" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000741 a mkl:DocumentWork ;
+    dcterms:title "박산운" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000746 a mkl:DocumentWork ;
+    dcterms:title "7월 14일" ;
+    mkl:titleOriginal "Le Quatorze Juillet" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1902" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D000755 a mkl:DocumentWork ;
+    dcterms:title "A. N. 화이트헤드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000756 a mkl:DocumentWork ;
+    dcterms:title "서문(액티브 앤솔로지)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D000757 a mkl:DocumentWork ;
+    dcterms:title "C. 데이루이즈" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000758 a mkl:DocumentWork ;
+    dcterms:title "D. H. 로런스" ;
+    mkl:titleOriginal "D.H.Lawrence" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000759 a mkl:DocumentWork ;
+    dcterms:title "I. A. 부하린" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000783 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/worldswork08pagegoog/page/9921/mode/1up> ;
+    dcterms:title "러디어드 키플링(파커)" ;
+    mkl:titleOriginal "Rudyard Kipling" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1908.02." ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000784 a mkl:DocumentWork ;
+    dcterms:title "르 피가로(1909.02.20.)" ;
+    mkl:titleOriginal "Le Figaro" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1909.02.20." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "신문" .
+
+mkl:D000786 a mkl:DocumentWork ;
+    dcterms:title "맥" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000793 a mkl:DocumentWork ;
+    dcterms:title "반론" ;
+    mkl:titleOriginal "Counterstatement" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000798 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/poems/44897/an-essay-on-criticism-part-2> ;
+    dcterms:title "비평론" ;
+    mkl:titleOriginal "An Essay On Criticism" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1711" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000801 a mkl:DocumentWork ;
+    dcterms:title "사회주의자와 인텔리겐챠" ;
+    mkl:titleOriginal "Der Sozialismus und die Intellektuellen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1923" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000804 a mkl:DocumentWork ;
+    dcterms:title "서문(시집)" ;
+    mkl:titleOriginal "Preface(Poems)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1853" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서문" .
+
+mkl:D000806 a mkl:DocumentWork ;
+    dcterms:title "성찰: 휴머니즘과 예술철학에 대한 에세이" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론집" .
+
+mkl:D000807 a mkl:DocumentWork ;
+    dcterms:title "세계의 일(1908.02.)" ;
+    mkl:titleOriginal "The World's Work" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1908.02." ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000808 a mkl:DocumentWork ;
+    mkl:link <https://www.academie-francaise.fr/la-poesie-pure> ;
+    dcterms:title "순수시" ;
+    mkl:titleOriginal "La poésie pure" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000812 a mkl:DocumentWork ;
+    dcterms:title "시문학" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000817 a mkl:DocumentWork ;
+    dcterms:title "시원" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D000821 a mkl:DocumentWork ;
+    dcterms:title "시학(아리스토텔레스)" ;
+    mkl:titleOriginal "Περὶ ποιητικῆς" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "논문" .
+
+mkl:D000825 a mkl:DocumentWork ;
+    dcterms:title "악시옹" ;
+    mkl:titleOriginal "L'Action" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000849 a mkl:DocumentWork ;
+    dcterms:title "옥스포드 영시집, 1250-1900" ;
+    mkl:titleOriginal "The Oxford Book of English Verse, 1250-1900" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1900" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D000850 a mkl:DocumentWork ;
+    dcterms:title "괴테" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D000855 a mkl:DocumentWork ;
+    dcterms:title "잊힌 노래" ;
+    mkl:titleOriginal "Ariettes oubliées" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000856 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_%281884%29/Art_po%C3%A9tique> ;
+    dcterms:title "작시법" ;
+    mkl:titleOriginal "Art Poétique" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1882" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000864 a mkl:DocumentWork ;
+    dcterms:title "전쟁 편지" ;
+    mkl:titleOriginal "Lettres de guerre" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "편지" .
+
+mkl:D000865 a mkl:DocumentWork ;
+    dcterms:title "죽음의 기쁨" ;
+    mkl:titleOriginal "Le Mort joyeux" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D000871 a mkl:DocumentWork ;
+    dcterms:title "알베르 카뮈" ;
+    mkl:titleOriginal "Camus" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000874 a mkl:DocumentWork ;
+    mkl:link <https://upload.wikimedia.org/wikipedia/commons/b/bf/Essays_in_criticism._Second_series_%28IA_essaysincriticis03arno%29.pdf> ;
+    dcterms:title "토머스 그레이" ;
+    mkl:titleOriginal "Thomas Gray" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1880" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평론" .
+
+mkl:D000875 a mkl:DocumentWork ;
+    dcterms:title "서문(파운드 시선집)" ;
+    mkl:titleOriginal "Introduction" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서문" .
+
+mkl:D000889 a mkl:DocumentWork ;
+    mkl:link <https://www.lyriktheorie.uni-wuppertal.de/lyriktheorie/texte/1902_gregh1.html> ;
+    dcterms:title "휴머니즘" ;
+    mkl:titleOriginal "L'Humanisme" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1902" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "매니페스토" .
+
+mkl:D000890 a mkl:DocumentWork ;
+    dcterms:title "게오르그 찰맨" ;
+    mkl:titleOriginal "Georg Tscharmann" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D000947 a mkl:DocumentWork ;
+    dcterms:title "김광현" ;
+    dcterms:language "국내" .
+
+mkl:D000948 a mkl:DocumentWork ;
+    dcterms:title "기쿠치 간" ;
+    dcterms:language "국외" .
+
+mkl:D000949 a mkl:DocumentWork ;
+    dcterms:title "김일엽" ;
+    dcterms:language "국내" .
+
+mkl:D000950 a mkl:DocumentWork ;
+    dcterms:title "르콩트 드 릴" ;
+    dcterms:language "국외" .
+
+mkl:D000951 a mkl:DocumentWork ;
+    dcterms:title "보카치오" ;
+    dcterms:language "국외" .
+
+mkl:D000952 a mkl:DocumentWork ;
+    dcterms:title "복스(잡지)" ;
+    dcterms:language "국외" ;
+    mkl:genre "잡지" .
+
+mkl:D000953 a mkl:DocumentWork ;
+    dcterms:title "쉬르레알리스트" ;
+    dcterms:language "국외" ;
+    mkl:genre "잡지" .
+
+mkl:D000954 a mkl:DocumentWork ;
+    dcterms:title "시(잡지)" ;
+    dcterms:language "국외" ;
+    mkl:genre "잡지" .
+
+mkl:D000955 a mkl:DocumentWork ;
+    dcterms:title "이반 골" ;
+    dcterms:language "국외" .
+
+mkl:D000956 a mkl:DocumentWork ;
+    dcterms:title "이상화" ;
+    dcterms:language "국내" .
+
+mkl:D000957 a mkl:DocumentWork ;
+    dcterms:title "이장희" ;
+    dcterms:language "국내" .
+
+mkl:D000958 a mkl:DocumentWork ;
+    dcterms:title "장서언" ;
+    dcterms:language "국내" .
+
+mkl:D000959 a mkl:DocumentWork ;
+    dcterms:title "조르주 사둘" ;
+    dcterms:language "국외" .
+
+mkl:D000960 a mkl:DocumentWork ;
+    dcterms:title "존 밀링턴 싱" ;
+    dcterms:language "국외" .
+
+mkl:D000961 a mkl:DocumentWork ;
+    dcterms:title "캐서린 맨스필드" ;
+    dcterms:language "국외" .
+
+mkl:D000962 a mkl:DocumentWork ;
+    dcterms:title "프란체스코 페트라르카" ;
+    dcterms:language "국외" .
+
+mkl:D000963 a mkl:DocumentWork ;
+    dcterms:title "오토 바우어" ;
+    dcterms:language "국외" .
+
+mkl:D000964 a mkl:DocumentWork ;
+    dcterms:title "파울 클레" ;
+    dcterms:language "국외" .
+
+mkl:D000965 a mkl:DocumentWork ;
+    dcterms:title "프리츠 슈트리히" ;
+    dcterms:language "국외" .
+
+mkl:D000966 a mkl:DocumentWork ;
+    dcterms:title "이병철" ;
+    dcterms:language "국내" .
+
+mkl:D000967 a mkl:DocumentWork ;
+    dcterms:title "학병" ;
+    dcterms:language "국내" ;
+    mkl:genre "잡지" .
+
+mkl:D000968 a mkl:DocumentWork ;
+    dcterms:title "염상섭" ;
+    dcterms:language "국내" .
+
+mkl:D000969 a mkl:DocumentWork ;
+    dcterms:title "장덕조" ;
+    dcterms:language "국내" .
+
+mkl:D000970 a mkl:DocumentWork ;
+    dcterms:title "최서해" ;
+    dcterms:language "국내" .
+
+mkl:D000971 a mkl:DocumentWork ;
+    dcterms:title "마야콥스키" ;
+    dcterms:language "국외" .
+
+mkl:D000972 a mkl:DocumentWork ;
+    dcterms:title "예세닌" ;
+    dcterms:language "국외" .
+
+mkl:D000973 a mkl:DocumentWork ;
+    dcterms:title "헤르만 바빙크" ;
+    dcterms:language "국외" .
+
+mkl:D000978 a mkl:DocumentWork ;
+    dcterms:title "헨더슨" ;
+    dcterms:language "국외" .
+
+mkl:D001028 a mkl:DocumentWork ;
+    dcterms:title "중앙일보" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:genre "신문" .
+
+mkl:D001050 a mkl:DocumentWork ;
+    mkl:link <https://www.lieder.net/lieder/get_text.html?TextId=15081> ;
+    dcterms:title "나귀 쌍통" ;
+    mkl:titleOriginal "Ass-face" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001053 a mkl:DocumentWork ;
+    dcterms:title "스페인" ;
+    mkl:titleOriginal "Spain" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001054 a mkl:DocumentWork ;
+    dcterms:title "판단력비판" ;
+    mkl:titleOriginal "Kritik der Urteilskraft" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1790" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001055 a mkl:DocumentWork ;
+    dcterms:title "앤드류 브래들리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001056 a mkl:DocumentWork ;
+    dcterms:title "조지 버클리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001057 a mkl:DocumentWork ;
+    dcterms:title "헤라클레이토스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001058 a mkl:DocumentWork ;
+    dcterms:title "앨저넌 찰스 스윈번" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001073 a mkl:DocumentWork ;
+    dcterms:title "애매성의 일곱 가지 유형" ;
+    mkl:titleOriginal "Seven Types of Ambiguity" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001079 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/ebooks/6336> ;
+    dcterms:title "마음의 오용" ;
+    mkl:titleOriginal "The Misuse of Mind" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "연구서" .
+
+mkl:D001080 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/ebooks/39328> ;
+    dcterms:title "영문학사(이폴리트 테느)" ;
+    mkl:titleOriginal "Histoire de la littérature anglaise" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1863" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001081 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/ebooks/39328> ;
+    dcterms:title "서문(영문학사)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1863" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D001082 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/in.ernet.dli.2015.187396/2015.187396.A-Hundred-Years-Of-Psychology_djvu.txt> ;
+    dcterms:title "심리학의 100년" ;
+    mkl:titleOriginal "A Hundred Years of Psycholog" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001088 a mkl:DocumentWork ;
+    mkl:link <https://catalog.hathitrust.org/Record/000207674> ;
+    dcterms:title "예술과 문학에 있어서의 미의 성질" ;
+    mkl:titleOriginal "The Nature of Beauty in Art and Literature" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1927" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001091 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/details/poemsbystephensp0000unse/page/n7/mode/2up> ;
+    dcterms:title "시(스티븐 스펜더, 시집)" ;
+    mkl:titleOriginal "Poems" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001092 a mkl:DocumentWork ;
+    dcterms:title "새해(시)" ;
+    mkl:titleOriginal "New Year" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001094 a mkl:DocumentWork ;
+    mkl:link <https://catalog.hathitrust.org/Record/000619379> ;
+    dcterms:title "심리학:사실에 기반한 교과서" ;
+    mkl:titleOriginal "Psychology: A Factual Textbook" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001095 a mkl:DocumentWork ;
+    mkl:link <https://books.google.co.kr/books/about/Poetry_and_Contemplation.html?id=DIfRAwAAQBAJ&redir_esc=y> ;
+    dcterms:title "시와 사색: 시학에 대한 새로운 서문" ;
+    mkl:titleOriginal "Poetry and Contemplation: A New Preface to Poetics" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1937" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001096 a mkl:DocumentWork ;
+    dcterms:title "읽기의 ABC" ;
+    mkl:titleOriginal "ABC of Reading" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001097 a mkl:DocumentWork ;
+    dcterms:title "숭고에 대하여" ;
+    mkl:titleOriginal "Περὶ ὕψους" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "기원후 1세기" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001099 a mkl:DocumentWork ;
+    dcterms:title "이어지는 시에 대한 설명" ;
+    mkl:titleOriginal "An Account of the Ensuing Poem" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1667" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D001100 a mkl:DocumentWork ;
+    mkl:link <https://en.wikisource.org/wiki/Annus_Mirabilis:_The_Year_of_Wonders> ;
+    dcterms:title "기적의 해" ;
+    mkl:titleOriginal "Annus Mirabilis: The Year of Wonders" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1667" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서사시" .
+
+mkl:D001119 a mkl:DocumentWork ;
+    dcterms:title "보바리 부인" ;
+    mkl:titleOriginal "Madame Bovary" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1856" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001120 a mkl:DocumentWork ;
+    dcterms:title "절곡" ;
+    mkl:titleOriginal "Song Of Songs" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001121 a mkl:DocumentWork ;
+    dcterms:title "서시(엘리엇)" ;
+    mkl:titleOriginal "Preludes" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1915" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001122 a mkl:DocumentWork ;
+    dcterms:title "귀" ;
+    mkl:titleOriginal "Mon oreille" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001123 a mkl:DocumentWork ;
+    dcterms:title "희망은 너덜너덜한 깃발" ;
+    mkl:titleOriginal "Hope is a Tattered Flag" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001124 a mkl:DocumentWork ;
+    dcterms:title "사슬에서 풀린 프로메테우스" ;
+    mkl:titleOriginal "Prometheus Unbound" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "극" .
+
+mkl:D001125 a mkl:DocumentWork ;
+    dcterms:title "헌사(키츠)" ;
+    mkl:titleOriginal "Dedication" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001127 a mkl:DocumentWork ;
+    dcterms:title "오리애드" ;
+    mkl:titleOriginal "Oread" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001128 a mkl:DocumentWork ;
+    dcterms:title "루크리스의 능욕" ;
+    mkl:titleOriginal "The Rape of Lucrece" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서사시" .
+
+mkl:D001129 a mkl:DocumentWork ;
+    dcterms:title "레 미제라블" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001130 a mkl:DocumentWork ;
+    dcterms:title "적과 흑" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001131 a mkl:DocumentWork ;
+    dcterms:title "파르므의 수도원" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001132 a mkl:DocumentWork ;
+    dcterms:title "파도" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001133 a mkl:DocumentWork ;
+    dcterms:title "등대로" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001134 a mkl:DocumentWork ;
+    dcterms:title "젊은 베르테르의 슬픔" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001135 a mkl:DocumentWork ;
+    dcterms:title "부활" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001136 a mkl:DocumentWork ;
+    dcterms:title "안나 카레니나" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001137 a mkl:DocumentWork ;
+    dcterms:title "죄와 벌" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001138 a mkl:DocumentWork ;
+    dcterms:title "악령" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001139 a mkl:DocumentWork ;
+    dcterms:title "카라마조프 가의 형제들" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001140 a mkl:DocumentWork ;
+    dcterms:title "처녀지" ;
+    mkl:titleOriginal "Новь" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1877" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001141 a mkl:DocumentWork ;
+    dcterms:title "연기" ;
+    mkl:titleOriginal "Дым" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1867" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001142 a mkl:DocumentWork ;
+    dcterms:title "아버지와 아들" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001143 a mkl:DocumentWork ;
+    dcterms:title "막심 고리키" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001144 a mkl:DocumentWork ;
+    dcterms:title "존 키츠" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001145 a mkl:DocumentWork ;
+    dcterms:title "이상한 만남" ;
+    mkl:titleOriginal "Strange Meeting" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001146 a mkl:DocumentWork ;
+    dcterms:title "허무" ;
+    mkl:titleOriginal "Futility" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001147 a mkl:DocumentWork ;
+    dcterms:title "한용운" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001148 a mkl:DocumentWork ;
+    dcterms:title "김유정" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001149 a mkl:DocumentWork ;
+    dcterms:title "감정 교육" ;
+    mkl:titleOriginal "L'Éducation sentimentale" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1869" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001150 a mkl:DocumentWork ;
+    dcterms:title "아들과 연인" ;
+    mkl:titleOriginal "Sons and Lovers" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1913" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001151 a mkl:DocumentWork ;
+    dcterms:title "시간과 강에 관하여" ;
+    mkl:titleOriginal "Of Time and the River" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1935" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001152 a mkl:DocumentWork ;
+    dcterms:title "정체" ;
+    mkl:titleOriginal "In Chancery" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001153 a mkl:DocumentWork ;
+    dcterms:title "포사이트 가 이야기" ;
+    mkl:titleOriginal "The Forsyte Saga" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001154 a mkl:DocumentWork ;
+    dcterms:title "사자와 그림자" ;
+    mkl:titleOriginal "Lions and Shadows: An Education in the Twenties" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1938" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이집" .
+
+mkl:D001155 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/poems/45364/the-lotos-eaters> ;
+    dcterms:title "연꽃 먹는 사람들" ;
+    mkl:titleOriginal "The Lotos-eaters" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1832" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001156 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/poems/45384/the-princess-tears-idle-tears> ;
+    dcterms:title "공주" ;
+    mkl:titleOriginal "The Princess" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1947" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001157 a mkl:DocumentWork ;
+    mkl:link <https://www.poetryfoundation.org/poems/45392/ulysses> ;
+    dcterms:title "율리시즈(테니슨)" ;
+    mkl:titleOriginal "Ulysses" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1833" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001159 a mkl:DocumentWork ;
+    dcterms:title "존 굴드 플레처" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001160 a mkl:DocumentWork ;
+    dcterms:title "비" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001161 a mkl:DocumentWork ;
+    dcterms:title "텅 빈 사람들" ;
+    mkl:titleOriginal "The Hollow Men" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001162 a mkl:DocumentWork ;
+    dcterms:title "여인의 초상" ;
+    mkl:titleOriginal "Portrait of a Lady" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1915" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001163 a mkl:DocumentWork ;
+    dcterms:title "자석산" ;
+    mkl:titleOriginal "The Magnetic Mountain" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001164 a mkl:DocumentWork ;
+    dcterms:title "깃털에서 쇠로" ;
+    mkl:titleOriginal "From Feathers to Iron" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1931" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001165 a mkl:DocumentWork ;
+    dcterms:title "충돌" ;
+    mkl:titleOriginal "The Conflict" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001166 a mkl:DocumentWork ;
+    mkl:link <https://allpoetry.com/poem/8493025-Petition-by-W-H-Auden> ;
+    dcterms:title "청원" ;
+    mkl:titleOriginal "Petition" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001167 a mkl:DocumentWork ;
+    dcterms:title "에밀" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "사상서" .
+
+mkl:D001168 a mkl:DocumentWork ;
+    dcterms:title "고요한 돈강" ;
+    mkl:titleOriginal "Тихий Дон" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928~1940" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001169 a mkl:DocumentWork ;
+    dcterms:title "햄릿과 돈키호테" ;
+    mkl:titleOriginal "Гамлет и Дон-Кихот" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1860" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "에세이" .
+
+mkl:D001170 a mkl:DocumentWork ;
+    dcterms:title "메인 스트리트" ;
+    mkl:titleOriginal "Main Street" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001171 a mkl:DocumentWork ;
+    dcterms:title "멋진 신세계" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1932" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001176 a mkl:DocumentWork ;
+    dcterms:title "시(미국 잡지)" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D001177 a mkl:DocumentWork ;
+    dcterms:title "밤 구름" ;
+    mkl:titleOriginal "Night Clouds" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1925" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001178 a mkl:DocumentWork ;
+    dcterms:title "오이디푸스 왕" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D001179 a mkl:DocumentWork ;
+    dcterms:title "라신" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001180 a mkl:DocumentWork ;
+    dcterms:title "몰리에르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001181 a mkl:DocumentWork ;
+    dcterms:title "도적들" ;
+    mkl:titleOriginal "Die Räuber" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1781" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D001182 a mkl:DocumentWork ;
+    dcterms:title "인형의 집" ;
+    mkl:titleOriginal "Et Dukkehjem" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1879" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D001183 a mkl:DocumentWork ;
+    dcterms:title "J. M. 배리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001184 a mkl:DocumentWork ;
+    dcterms:title "월출" ;
+    mkl:titleOriginal "The Rising of the Moon" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D001185 a mkl:DocumentWork ;
+    dcterms:title "바다로 향하는 기사들" ;
+    mkl:titleOriginal "Riders to the Sea" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1904" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "희곡" .
+
+mkl:D001186 a mkl:DocumentWork ;
+    dcterms:title "재의 수요일" ;
+    mkl:titleOriginal "Ash Wednesday" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "장시" .
+
+mkl:D001187 a mkl:DocumentWork ;
+    dcterms:title "크리스토퍼 이셔우드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001189 a mkl:DocumentWork ;
+    dcterms:title "파멜라" ;
+    mkl:titleOriginal "Pamela" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001190 a mkl:DocumentWork ;
+    dcterms:title "장미 이야기" ;
+    mkl:titleOriginal "le Roman de la Rose" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001191 a mkl:DocumentWork ;
+    dcterms:title "월터 스코트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001192 a mkl:DocumentWork ;
+    dcterms:title "알렉상드르 뒤마" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001193 a mkl:DocumentWork ;
+    dcterms:title "토마스 만" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001194 a mkl:DocumentWork ;
+    dcterms:title "업튼 싱클레어" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001195 a mkl:DocumentWork ;
+    dcterms:title "존 도스 패소스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001196 a mkl:DocumentWork ;
+    dcterms:title "장 드 라 퐁텐" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001197 a mkl:DocumentWork ;
+    dcterms:title "조너선 스위프트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001198 a mkl:DocumentWork ;
+    dcterms:title "H. G. 웰스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001199 a mkl:DocumentWork ;
+    dcterms:title "크리스티안 폰 에렌펠스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001200 a mkl:DocumentWork ;
+    dcterms:title "사의 승리" ;
+    mkl:titleOriginal "Trionfo della morte" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001201 a mkl:DocumentWork ;
+    dcterms:title "소포클레스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001202 a mkl:DocumentWork ;
+    dcterms:title "유리피데스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001203 a mkl:DocumentWork ;
+    dcterms:title "아리스토파네스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001204 a mkl:DocumentWork ;
+    dcterms:title "버질" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001205 a mkl:DocumentWork ;
+    dcterms:title "루크레티우스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001206 a mkl:DocumentWork ;
+    dcterms:title "루이지 피란델로" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001207 a mkl:DocumentWork ;
+    dcterms:title "볼테르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001208 a mkl:DocumentWork ;
+    dcterms:title "몽테뉴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001209 a mkl:DocumentWork ;
+    dcterms:title "파스칼" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001210 a mkl:DocumentWork ;
+    dcterms:title "빛(앙리 바르뷔스)" ;
+    mkl:titleOriginal "Clarté" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001211 a mkl:DocumentWork ;
+    dcterms:title "포화(앙리 바르뷔스)" ;
+    mkl:titleOriginal "Le Feu" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001212 a mkl:DocumentWork ;
+    dcterms:title "켄터베리 이야기" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이야기책" .
+
+mkl:D001213 a mkl:DocumentWork ;
+    dcterms:title "루마니아 일기" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001214 a mkl:DocumentWork ;
+    dcterms:title "대지의 성장(소설)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1917" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001215 a mkl:DocumentWork ;
+    dcterms:title "아르네(소설)" ;
+    mkl:titleOriginal "Arne" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1859" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001216 a mkl:DocumentWork ;
+    dcterms:title "화환(소설)" ;
+    mkl:titleOriginal "Kransen" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001217 a mkl:DocumentWork ;
+    dcterms:title "죽음의 무도(소설)" ;
+    mkl:titleOriginal "Dödsdansen" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1900" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001218 a mkl:DocumentWork ;
+    dcterms:title "검찰관(희곡)" ;
+    mkl:titleOriginal "Ревизор" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1836" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001219 a mkl:DocumentWork ;
+    dcterms:title "사닌(소설)" ;
+    mkl:titleOriginal "Санин" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001220 a mkl:DocumentWork ;
+    dcterms:title "어디로 가나(소설)" ;
+    mkl:titleOriginal "Quo Vadis" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1895" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001221 a mkl:DocumentWork ;
+    dcterms:title "벌레의 생활(소설)" ;
+    mkl:titleOriginal "Ze života hmyzu" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1922" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001222 a mkl:DocumentWork ;
+    dcterms:title "농민들(소설)" ;
+    mkl:titleOriginal "Chlopi" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1904" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001223 a mkl:DocumentWork ;
+    dcterms:title "낚시꾼 고양이의 거리(소설)" ;
+    mkl:titleOriginal "A halászó macska utcája" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1936" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001224 a mkl:DocumentWork ;
+    dcterms:title "부러진 날개(시집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001225 a mkl:DocumentWork ;
+    dcterms:title "시경(詩經)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시가집" .
+
+mkl:D001226 a mkl:DocumentWork ;
+    dcterms:title "당시선(시선집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시선집" .
+
+mkl:D001227 a mkl:DocumentWork ;
+    dcterms:title "고향(소설, 이기영)" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001228 a mkl:DocumentWork ;
+    dcterms:title "탑(소설)" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001229 a mkl:DocumentWork ;
+    dcterms:title "천변풍경(소설)" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001230 a mkl:DocumentWork ;
+    dcterms:title "대하(소설, 김남천)" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001231 a mkl:DocumentWork ;
+    mkl:link <https://anthology.lib.virginia.edu/work/Wordsworth/wordsworth-preface.pdf> ;
+    dcterms:title "서정담시집 서문" ;
+    mkl:titleOriginal "Preface to Lyrical Ballads" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1802" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D001232 a mkl:DocumentWork ;
+    dcterms:title "윌프레드 오언" ;
+    mkl:titleOriginal "Wilfred Owen" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001233 a mkl:DocumentWork ;
+    dcterms:title "북위 42도선" ;
+    mkl:titleOriginal "The 42nd Parallel" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001234 a mkl:DocumentWork ;
+    dcterms:title "테오도르 립스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001235 a mkl:DocumentWork ;
+    dcterms:title "빌헬름 딜타이" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001236 a mkl:DocumentWork ;
+    dcterms:title "마이클 로버츠" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001237 a mkl:DocumentWork ;
+    dcterms:title "펠릭스 크뤼거" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001238 a mkl:DocumentWork ;
+    dcterms:title "에드워드 티치너" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001239 a mkl:DocumentWork ;
+    dcterms:title "구약" ;
+    mkl:titleOriginal "Old Testament" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "성경" .
+
+mkl:D001240 a mkl:DocumentWork ;
+    dcterms:title "신약" ;
+    mkl:titleOriginal "New Testament" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "성경" .
+
+mkl:D001241 a mkl:DocumentWork ;
+    dcterms:title "인간혐오자" ;
+    mkl:titleOriginal "Le Misanthrope" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001242 a mkl:DocumentWork ;
+    dcterms:title "햄릿(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001243 a mkl:DocumentWork ;
+    dcterms:title "막베스(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001244 a mkl:DocumentWork ;
+    dcterms:title "오셀로(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001245 a mkl:DocumentWork ;
+    dcterms:title "리어왕(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001246 a mkl:DocumentWork ;
+    dcterms:title "소네트(셰익스피어)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001247 a mkl:DocumentWork ;
+    dcterms:title "수전노" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001248 a mkl:DocumentWork ;
+    dcterms:title "캉디드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001249 a mkl:DocumentWork ;
+    dcterms:title "고리오 영감" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001250 a mkl:DocumentWork ;
+    dcterms:title "외제니 그랑데" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001251 a mkl:DocumentWork ;
+    dcterms:title "파르마의 수도원" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001252 a mkl:DocumentWork ;
+    dcterms:title "감정교육" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001253 a mkl:DocumentWork ;
+    dcterms:title "제르미날" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001254 a mkl:DocumentWork ;
+    dcterms:title "어머니(고리키)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001255 a mkl:DocumentWork ;
+    dcterms:title "팔뤼드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001256 a mkl:DocumentWork ;
+    dcterms:title "미국의 비극" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001257 a mkl:DocumentWork ;
+    dcterms:title "무기여 잘 있거라" ;
+    mkl:titleOriginal "A Farewell to Arms" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001258 a mkl:DocumentWork ;
+    dcterms:title "아Q정전" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001259 a mkl:DocumentWork ;
+    dcterms:title "악의 꽃(시집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001260 a mkl:DocumentWork ;
+    dcterms:title "지혜시집" ;
+    mkl:titleOriginal "Sagesse" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001261 a mkl:DocumentWork ;
+    dcterms:title "말라르메 시집(시집)" ;
+    mkl:titleOriginal "Poésies" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001262 a mkl:DocumentWork ;
+    dcterms:title "풀잎(시집)" ;
+    mkl:titleOriginal "Leaves of Grass" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001263 a mkl:DocumentWork ;
+    dcterms:title "칼 샌드벅 시집(시집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001264 a mkl:DocumentWork ;
+    dcterms:title "예이츠 시집(시집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001265 a mkl:DocumentWork ;
+    dcterms:title "해변의 묘지(시)" ;
+    mkl:titleOriginal "Le Cimetière marin" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001266 a mkl:DocumentWork ;
+    dcterms:title "릴케 시집(시집)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001267 a mkl:DocumentWork ;
+    dcterms:title "유디트(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001268 a mkl:DocumentWork ;
+    dcterms:title "바다에서 온 여인" ;
+    mkl:titleOriginal "Fruen fra havet" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001269 a mkl:DocumentWork ;
+    dcterms:title "어둠의 힘(희곡)" ;
+    mkl:titleOriginal "Власть тьмы" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001270 a mkl:DocumentWork ;
+    dcterms:title "벚나무 동산" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001271 a mkl:DocumentWork ;
+    dcterms:title "세 자매(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001272 a mkl:DocumentWork ;
+    dcterms:title "밑바닥에서" ;
+    mkl:titleOriginal "На дне" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001273 a mkl:DocumentWork ;
+    dcterms:title "은상자(희곡)" ;
+    mkl:titleOriginal "The Silver Box" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001274 a mkl:DocumentWork ;
+    dcterms:title "카디프를 향해 동쪽으로" ;
+    mkl:titleOriginal "Bound East for Cardiff" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001275 a mkl:DocumentWork ;
+    dcterms:title "황제 존스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001276 a mkl:DocumentWork ;
+    dcterms:title "거리의 풍경(희곡)" ;
+    mkl:titleOriginal "Street scene" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001277 a mkl:DocumentWork ;
+    dcterms:title "칸(시)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001278 a mkl:DocumentWork ;
+    dcterms:title "도덕과 종교의 두 원천" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "철학서" .
+
+mkl:D001279 a mkl:DocumentWork ;
+    dcterms:title "마의 산" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1924" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001280 a mkl:DocumentWork ;
+    dcterms:title "전원교향곡" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001281 a mkl:DocumentWork ;
+    dcterms:title "엘렉트라(희곡)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "희곡" .
+
+mkl:D001282 a mkl:DocumentWork ;
+    dcterms:title "아서 퀼러코치" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001283 a mkl:DocumentWork ;
+    dcterms:title "W. P. 커" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001284 a mkl:DocumentWork ;
+    dcterms:title "프랜시스 베이컨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001285 a mkl:DocumentWork ;
+    dcterms:title "존 스튜어트 밀" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001286 a mkl:DocumentWork ;
+    dcterms:title "A. C. 와드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001287 a mkl:DocumentWork ;
+    dcterms:title "리처드 그린 몰턴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001288 a mkl:DocumentWork ;
+    dcterms:title "오귀스트 콩트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001289 a mkl:DocumentWork ;
+    dcterms:title "블라디미르 프리체" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001290 a mkl:DocumentWork ;
+    dcterms:title "게오르그 루카치" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001291 a mkl:DocumentWork ;
+    dcterms:title "J. B. 왓슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001292 a mkl:DocumentWork ;
+    dcterms:title "데카르트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001293 a mkl:DocumentWork ;
+    dcterms:title "조지프 애디슨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001294 a mkl:DocumentWork ;
+    dcterms:title "명상록" ;
+    mkl:titleOriginal "Τὰ εἰς ἑαυτόν" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "161-180" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "일기" .
+
+mkl:D001295 a mkl:DocumentWork ;
+    dcterms:title "팡세" ;
+    mkl:titleOriginal "Pensées" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1670" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "철학서" .
+
+mkl:D001296 a mkl:DocumentWork ;
+    dcterms:title "조르주 상드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001297 a mkl:DocumentWork ;
+    dcterms:title "생트뵈브" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001298 a mkl:DocumentWork ;
+    dcterms:title "아나톨 프랑스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001299 a mkl:DocumentWork ;
+    dcterms:title "앙드레 말로" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001300 a mkl:DocumentWork ;
+    dcterms:title "앙드레 샹송" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001301 a mkl:DocumentWork ;
+    dcterms:title "앙리 바르뷔스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001302 a mkl:DocumentWork ;
+    dcterms:title "레미 드 구르몽" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001303 a mkl:DocumentWork ;
+    dcterms:title "폴 포르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001304 a mkl:DocumentWork ;
+    dcterms:title "미구엘 드 세르반테스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001305 a mkl:DocumentWork ;
+    dcterms:title "파나이트 이스트라티" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001306 a mkl:DocumentWork ;
+    dcterms:title "니체" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001307 a mkl:DocumentWork ;
+    dcterms:title "밀턴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001308 a mkl:DocumentWork ;
+    dcterms:title "존 던" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001309 a mkl:DocumentWork ;
+    dcterms:title "윌리엄 워즈워스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001310 a mkl:DocumentWork ;
+    dcterms:title "콜리지" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001311 a mkl:DocumentWork ;
+    dcterms:title "아놀드 베넷" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001312 a mkl:DocumentWork ;
+    dcterms:title "그레고리 부인" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001313 a mkl:DocumentWork ;
+    dcterms:title "던세이니 경" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001314 a mkl:DocumentWork ;
+    dcterms:title "프리드리히 실러" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001315 a mkl:DocumentWork ;
+    dcterms:title "노발리스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001316 a mkl:DocumentWork ;
+    dcterms:title "하인리히 하이네" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001317 a mkl:DocumentWork ;
+    dcterms:title "게르하르트 하웁트만" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001318 a mkl:DocumentWork ;
+    dcterms:title "슈테판 게오르게" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001319 a mkl:DocumentWork ;
+    dcterms:title "게오르그 카이저" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001320 a mkl:DocumentWork ;
+    dcterms:title "에른스트 톨러" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001321 a mkl:DocumentWork ;
+    dcterms:title "슈테판 츠바이크" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001322 a mkl:DocumentWork ;
+    dcterms:title "루트비히 렌" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001323 a mkl:DocumentWork ;
+    dcterms:title "하인리히 만" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001324 a mkl:DocumentWork ;
+    dcterms:title "리온 포이히트방거" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001325 a mkl:DocumentWork ;
+    dcterms:title "안나 제거스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001326 a mkl:DocumentWork ;
+    dcterms:title "알프레트 칸토로비츠" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001327 a mkl:DocumentWork ;
+    dcterms:title "한스 카로사" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001328 a mkl:DocumentWork ;
+    dcterms:title "호프만스탈" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001329 a mkl:DocumentWork ;
+    dcterms:title "슈니츨러" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001330 a mkl:DocumentWork ;
+    dcterms:title "라이너 마리아 릴케" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001331 a mkl:DocumentWork ;
+    dcterms:title "사의 무도(소설)" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001332 a mkl:DocumentWork ;
+    dcterms:title "스트린드베리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001333 a mkl:DocumentWork ;
+    dcterms:title "비에른스티에르네 비외른손" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001334 a mkl:DocumentWork ;
+    dcterms:title "크누트 함순" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001335 a mkl:DocumentWork ;
+    dcterms:title "시그리드 운세트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001336 a mkl:DocumentWork ;
+    dcterms:title "알렉산드르 푸시킨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001337 a mkl:DocumentWork ;
+    dcterms:title "니콜라이 고골" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001338 a mkl:DocumentWork ;
+    dcterms:title "아르치바셰프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001339 a mkl:DocumentWork ;
+    dcterms:title "안드레예프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001340 a mkl:DocumentWork ;
+    dcterms:title "메레시콥스키" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001341 a mkl:DocumentWork ;
+    dcterms:title "에렌부르크" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001342 a mkl:DocumentWork ;
+    dcterms:title "티호노프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001343 a mkl:DocumentWork ;
+    dcterms:title "헨리크 시엔키에비치" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001344 a mkl:DocumentWork ;
+    dcterms:title "레이몬트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001345 a mkl:DocumentWork ;
+    dcterms:title "카렐 차페크" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001346 a mkl:DocumentWork ;
+    dcterms:title "욜란 푈데시" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001347 a mkl:DocumentWork ;
+    dcterms:title "마크 트웨인" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001348 a mkl:DocumentWork ;
+    dcterms:title "헤밍웨이" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001349 a mkl:DocumentWork ;
+    dcterms:title "토머스 울프" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001350 a mkl:DocumentWork ;
+    dcterms:title "유진 오닐" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001351 a mkl:DocumentWork ;
+    dcterms:title "칼 샌드버그" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001352 a mkl:DocumentWork ;
+    dcterms:title "로버트 프로스트" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001353 a mkl:DocumentWork ;
+    dcterms:title "어빙 배빗" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001354 a mkl:DocumentWork ;
+    dcterms:title "버넌 루이스 패링턴" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001355 a mkl:DocumentWork ;
+    dcterms:title "힐다 둘리틀" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001356 a mkl:DocumentWork ;
+    dcterms:title "사로지니 나이두" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001357 a mkl:DocumentWork ;
+    dcterms:title "에드워드 피츠제럴드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001358 a mkl:DocumentWork ;
+    dcterms:title "오마르 하이얌" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001359 a mkl:DocumentWork ;
+    dcterms:title "도연명" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001360 a mkl:DocumentWork ;
+    dcterms:title "빙신" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001361 a mkl:DocumentWork ;
+    dcterms:title "궈모뤄" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001362 a mkl:DocumentWork ;
+    dcterms:title "만세전(소설)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1922" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "소설" .
+
+mkl:D001363 a mkl:DocumentWork ;
+    dcterms:title "홍명희" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001364 a mkl:DocumentWork ;
+    dcterms:title "이기영" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001365 a mkl:DocumentWork ;
+    dcterms:title "한설야" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001366 a mkl:DocumentWork ;
+    dcterms:title "김남천" ;
+    dcterms:language "국내" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001367 a mkl:DocumentWork ;
+    dcterms:title "님의 침묵(시)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1926" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001368 a mkl:DocumentWork ;
+    dcterms:title "현해탄(시)" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1936" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001369 a mkl:DocumentWork ;
+    dcterms:title "세르게이 에이젠슈타인" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001370 a mkl:DocumentWork ;
+    dcterms:title "브세볼로드 푸도프킨" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001371 a mkl:DocumentWork ;
+    dcterms:title "장 지오노" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001372 a mkl:DocumentWork ;
+    dcterms:title "이냐치오 실로네" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001373 a mkl:DocumentWork ;
+    dcterms:title "조지 오웰" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001374 a mkl:DocumentWork ;
+    dcterms:title "B. L. 쿰부스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001375 a mkl:DocumentWork ;
+    dcterms:title "윌리 골드먼" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001376 a mkl:DocumentWork ;
+    dcterms:title "올더스 헉슬리" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001377 a mkl:DocumentWork ;
+    dcterms:title "에드워드 업워드" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001378 a mkl:DocumentWork ;
+    dcterms:title "렉스 워너" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001379 a mkl:DocumentWork ;
+    dcterms:title "루이스 맥니스" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001380 a mkl:DocumentWork ;
+    dcterms:title "가키노모토노 히토마로" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "정성훈" .
+
+mkl:D001381 a mkl:DocumentWork ;
+    dcterms:title "에트나의 엠페도클레스 외 여러 시" ;
+    mkl:titleOriginal "Empedocles on Etna, and Other Poems" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1852" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001382 a mkl:DocumentWork ;
+    dcterms:title "시집:새로운 판본" ;
+    mkl:titleOriginal "Poems: A New Edition" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1853" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001384 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/cache/epub/76031/pg76031-images.html> ;
+    dcterms:title "쾌락 원리의 저편" ;
+    mkl:titleOriginal "Beyond the Pleasure Principle" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001385 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/traditionexperim0000city/traditionexperim0000city_djvu.txt> ;
+    dcterms:title "오늘날 문학에서의 전통과 실험" ;
+    mkl:titleOriginal "Tradition and Experiment in Present-Day Literature" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "강연집" .
+
+mkl:D001386 a mkl:DocumentWork ;
+    mkl:link <https://archive.org/stream/traditionexperim0000city/traditionexperim0000city_djvu.txt> ;
+    dcterms:title "소설에서의 실험" ;
+    mkl:titleOriginal "Experiment in the Novel" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "강연록" .
+
+mkl:D001388 a mkl:DocumentWork ;
+    mkl:link <https://www.bartleby.com/lit-hub/the-english-poets/critical-introduction-by-matthew-arnold/> ;
+    dcterms:title "토머스 그레이(1716–1771)-매슈 아놀드의 비평적 서문" ;
+    mkl:titleOriginal "Thomas Gray (1716–1771) Critical Introduction by Matthew Arnold" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1880" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D001389 a mkl:DocumentWork ;
+    dcterms:title "시의 즐거움: 비평적 선집" ;
+    mkl:titleOriginal "The Pleasures of Poetry: A Critical Anthology" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1930" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론집" .
+
+mkl:D001390 a mkl:DocumentWork ;
+    dcterms:title "영국 시인 선집" ;
+    mkl:titleOriginal "The English Poets" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1880" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시인선집" .
+
+mkl:D001391 a mkl:DocumentWork ;
+    dcterms:title "시와 고전들" ;
+    mkl:titleOriginal "Poetry and the Classics" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1853" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "서문" .
+
+mkl:D001392 a mkl:DocumentWork ;
+    dcterms:title "딜레탕티즘에 대하여" ;
+    mkl:titleOriginal "Über den Dilettantismus" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1799" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "비평" .
+
+mkl:D001393 a mkl:DocumentWork ;
+    dcterms:title "타오르는 뺨(시집)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시집" .
+
+mkl:D001394 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Enqu%C3%AAte_sur_l%E2%80%99%C3%A9volution_litt%C3%A9raire/Symbolistes_et_D%C3%A9cadents/M._St%C3%A9phane_Mallarm%C3%A9> ;
+    dcterms:title "스테판 말라르메 대담" ;
+    mkl:titleOriginal "M. Stéphane Mallarmé" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "인터뷰" .
+
+mkl:D001395 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Enqu%C3%AAte_sur_l%E2%80%99%C3%A9volution_litt%C3%A9raire> ;
+    dcterms:title "문학적 진화에 관한 고찰" ;
+    mkl:titleOriginal "Enquête sur l’évolution littéraire" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "이론서" .
+
+mkl:D001396 a mkl:DocumentWork ;
+    dcterms:title "세계로의 부름" ;
+    mkl:titleOriginal "Appel au Monde" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001397 a mkl:DocumentWork ;
+    dcterms:title "한 러시아 아이를 위한 시" ;
+    mkl:titleOriginal "Poème pour un enfant russe" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시" .
+
+mkl:D001398 a mkl:DocumentWork ;
+    mkl:link <https://gallerycollections.courtauld.ac.uk/object-ms-1932-sc-1-1> ;
+    dcterms:title "에밀 베르나르에게 보낸 편지" ;
+    mkl:titleOriginal "Letter from Paul Cézanne to Emile Bernard dated 15 April 1904" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1904.04.15" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "편지" .
+
+mkl:D001399 a mkl:DocumentWork ;
+    mkl:link <https://www.lanrf.fr/products/la-nouvelle-revue-francaise-n-79-avril-1920> ;
+    dcterms:title "다다" ;
+    mkl:titleOriginal "Dada" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920.04.01." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "평론" .
+
+mkl:D001400 a mkl:DocumentWork ;
+    mkl:link <https://www.lanrf.fr/products/la-nouvelle-revue-francaise-n-79-avril-1920> ;
+    dcterms:title "라 누벨 르뷔 프랑세즈 79호" ;
+    mkl:titleOriginal "La Nouvelle Revue Française N' 79" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920.04.01." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D001401 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/files/60223/60223-h/60223-h.htm> ;
+    dcterms:title "동물과 그들의 사람, 사람과 그들의 동물" ;
+    mkl:titleOriginal "Les animaux et leurs hommes, les hommes et leurs animaux" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "시집" .
+
+mkl:D001402 a mkl:DocumentWork ;
+    mkl:link <https://www.gutenberg.org/files/60223/60223-h/60223-h.htm> ;
+    dcterms:title "서문(동물과 그들의 사람, 사람과 그들의 동물)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1920" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "서문" .
+
+mkl:D001403 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Vie_de_Michel-Ange/Avant-Propos> ;
+    dcterms:title "서문(미켈란젤로의 생애)" ;
+    mkl:titleOriginal "Avant-Propos(Vie de Michel-Ange)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서문" .
+
+mkl:D001404 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Vie_de_Michel-Ange> ;
+    dcterms:title "미켈란젤로의 생애" ;
+    mkl:titleOriginal "Vie de Michel-Ange" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1907" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평전" .
+
+mkl:D001405 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Vie_de_Beethoven/Pr%C3%A9face> ;
+    dcterms:title "서문(베토벤의 생애)" ;
+    mkl:titleOriginal "PRÉFACE(Vie de Beethoven)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1903" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서문" .
+
+mkl:D001406 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Vie_de_Beethoven> ;
+    dcterms:title "베토벤의 생애" ;
+    mkl:titleOriginal "Vie de Beethoven" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1903" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평전" .
+
+mkl:D001407 a mkl:DocumentWork ;
+    mkl:link <https://fr.wikisource.org/wiki/Vie_de_Tolsto%C3%AF> ;
+    dcterms:title "톨스토이의 생애" ;
+    mkl:titleOriginal "Vie de Tolstoï" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1911" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "평전" .
+
+mkl:D001408 a mkl:DocumentWork ;
+    mkl:link <https://gallica.bnf.fr/ark:/12148/bpt6k58451673/f59.item> ;
+    dcterms:title "시에 대한 노트" ;
+    mkl:titleOriginal "Notes sur la poésie" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929.12.15." ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잠언" .
+
+mkl:D001409 a mkl:DocumentWork ;
+    mkl:link <https://gallica.bnf.fr/ark:/12148/bpt6k58451673> ;
+    dcterms:title "초현실주의혁명 12호" ;
+    mkl:titleOriginal "La Révolution surréaliste 12" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1929.12.15." ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "잡지" .
+
+mkl:D001410 a mkl:DocumentWork ;
+    dcterms:title "말 없는 노래" ;
+    mkl:titleOriginal "Romances sans paroles" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1891" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시" .
+
+mkl:D001422 a mkl:DocumentWork ;
+    dcterms:title "차라투스트라는 이렇게 말했다" ;
+    mkl:titleOriginal "Also sprach Zarathustra" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1885" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "소설" .
+
+mkl:D001430 a mkl:DocumentWork ;
+    dcterms:title "탑(시집)" ;
+    mkl:titleOriginal "The Tower" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1928" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D001431 a mkl:DocumentWork ;
+    dcterms:title "나선계단과 기타 시들" ;
+    mkl:titleOriginal "The Winding Stair and Other Poems" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1933" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "시집" .
+
+mkl:D001434 a mkl:DocumentWork ;
+    mkl:link <https://babel.hathitrust.org/cgi/pt?id=uc1.$b277978&seq=11> ;
+    dcterms:title "서문(화학)" ;
+    mkl:titleOriginal "Introductory" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "서문" .
+
+mkl:D001435 a mkl:DocumentWork ;
+    mkl:link <https://babel.hathitrust.org/cgi/pt?id=uc1.$b277978&seq=11> ;
+    dcterms:title "화학" ;
+    mkl:titleOriginal "Chemistry" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1914" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "정성훈" ;
+    mkl:genre "이론서" .
+
+mkl:D001438 a mkl:DocumentWork ;
+    dcterms:title "대조(잡지)" ;
+    dcterms:language "국내" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "잡지" .
+
+mkl:D001450 a mkl:DocumentWork ;
+    dcterms:title "가을의 시" ;
+    mkl:titleOriginal "Chanson d'automne" ;
+    dcterms:language "국외" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "시" .
+
+mkl:D001451 a mkl:DocumentWork ;
+    dcterms:title "쥘 위레" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001452 a mkl:DocumentWork ;
+    dcterms:title "자코모 레오파르디" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001453 a mkl:DocumentWork ;
+    dcterms:title "카미유 모클레르" ;
+    dcterms:language "국외" ;
+    mkl:contributor.approver "전세진" .
+
+mkl:D001454 a mkl:DocumentWork ;
+    dcterms:title "전쟁 편지(1918.05.09.)" ;
+    mkl:titleOriginal "Lettres de guerre(1917.08.18.)" ;
+    dcterms:language "국외" ;
+    mkl:dateIssued "1919" ;
+    dcterms:type "글" ;
+    mkl:contributor.approver "전세진" ;
+    mkl:genre "편지" .
+
+mkl:D001455 a mkl:DocumentWork ;
+    dcterms:title "성경" ;
+    dcterms:language "국외" ;
+    dcterms:type "책" ;
+    mkl:contributor.approver "유건수" ;
+    mkl:genre "성경" .
+
+mkl:D001456 a mkl:DocumentWork ;
+    dcterms:title "33년 문예평단의 회고와 신년의 전망" ;
+    dcterms:language "국내" ;
+    mkl:dateIssued "1934" ;
+    dcterms:type "글" ;
+    mkl:genre "평론" .
