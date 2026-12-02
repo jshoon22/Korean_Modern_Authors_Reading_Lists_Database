@@ -1,0 +1,175 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mkl: <http://mkliterati.kr/> .
+@prefix nlon: <http://lod.nl.go.kr/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# ==============================================================================
+# 1. Class Definitions & Hierarchy
+# ==============================================================================
+foaf:Person a owl:Class .
+mkl:Document a owl:Class .
+mkl:DocumentWork a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentExpression a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+mkl:DocumentItem a owl:Class ;
+    rdfs:subClassOf mkl:Document .
+
+# ==============================================================================
+# 2. Object Properties: Person -> Document
+# ==============================================================================
+mkl:read a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+mkl:criticize a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+mkl:translate a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+mkl:recommend a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+mkl:cite a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+mkl:referTo a owl:ObjectProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range mkl:Document .
+
+# ==============================================================================
+# 3. Object Properties: Document -> Person
+# ==============================================================================
+mkl:contributor.author a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range foaf:Person .
+mkl:contributor.editor a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range foaf:Person .
+mkl:contributor.translator a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range foaf:Person .
+mkl:contributor.publisher a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range foaf:Person .
+mkl:contributor.participant a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range foaf:Person .
+
+# ==============================================================================
+# 4. Object Properties: Document -> Document
+# ==============================================================================
+mkl:hasPart a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range mkl:Document .
+mkl:isVersionOf a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range mkl:Document .
+mkl:isTranslationOf a owl:ObjectProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range mkl:Document .
+mkl:isRealizedThrough a owl:ObjectProperty ;
+    rdfs:domain mkl:DocumentWork ;
+    rdfs:range mkl:DocumentExpression .
+mkl:isEmbodiedIn a owl:ObjectProperty ;
+    rdfs:domain mkl:DocumentExpression ;
+    rdfs:range mkl:DocumentItem .
+
+# ==============================================================================
+# 5. Object Properties: External URI & Reifier Relations
+# ==============================================================================
+mkl:ISNI a owl:ObjectProperty ;
+    rdfs:domain foaf:Person .
+
+mkl:URI a owl:ObjectProperty ;
+    rdfs:domain mkl:Document .
+
+mkl:link a owl:ObjectProperty ;
+    rdfs:domain mkl:Document .
+
+# RDF 1.2 Reifier(mkl:rei-XXXXXX)에서 연결되는 Object Properties
+mkl:source a owl:ObjectProperty ;
+    rdfs:range mkl:Document .
+
+mkl:contributor.presuming a owl:ObjectProperty ;
+    rdfs:range foaf:Person .
+
+# ==============================================================================
+# 6. Datatype Properties: Person
+# ==============================================================================
+mkl:PersonID a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+foaf:name a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+mkl:nameForeignCharacter a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+mkl:realName a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+mkl:realNameForeignCharacter a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+nlon:birthYear a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+mkl:deathYear a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+mkl:birthPlace a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+foaf:gender a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+dcterms:alternative a owl:DatatypeProperty ;
+    rdfs:domain foaf:Person ;
+    rdfs:range xsd:string .
+
+# ==============================================================================
+# 7. Datatype Properties: Document
+# ==============================================================================
+mkl:DocumentID a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+dcterms:title a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+mkl:titleOriginal a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+dcterms:language a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+mkl:dateIssued a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+dcterms:type a owl:DatatypeProperty ;
+    rdfs:domain mkl:Document ;
+    rdfs:range xsd:string .
+
+# ==============================================================================
+# 8. Datatype Properties: Shared & Reifier Metadata Attributes
+# ==============================================================================
+# mkl:genre는 foaf:Person과 mkl:Document 양쪽에서 모두 사용
+mkl:genre a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+# mkl:contributor.approver는 Person, Document, Reifier 모두에서 사용
+mkl:contributor.approver a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+mkl:attitude a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+mkl:presumption a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+mkl:presumptionsource a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+mkl:originaltext a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
