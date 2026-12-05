@@ -6,22 +6,19 @@
 
 본 데이터셋은 원본 데이터인 `ReaidngList_Kimgirim.xlsx` 와 전체 스키마를 보여주는 `00_Schema.ttl`, 그리고 총 **7개 시트(5,434개 레코드)**를 변환한 **7개의 Turtle(`.ttl`) 파일**로 구성되며, 전체 트리플(Triple) 규모는 **총 27,760개**입니다. 
 
-| 구분 | 대상 클래스 / 구문 | 개체·진술 수 | 트리플 수 | 주요 내용 |
+| 구분 | 대상 클래스 / 구문 | 노드 수 | 트리플 수 | 주요 내용 |
 | :--- | :--- | :---: | :---: | :--- |
 | **인물** | `foaf:Person` (`mkl:P000001`~`P000513`) | 513건 | 5,814개 | 김기림 및 독서·비평 대상 국내외 문인·사상가 서지 정보 (ISNI, 생몰년, 원어명, 이칭, 주요 장르 등) |
 | **개념체 문헌** | `mkl:DocumentWork` (`mkl:Document`) | 882건 | 5,017개 | 특정 판본으로 한정되지 않는 추상적 저작 단위 문헌 (제목, 원제, 국내/국외 구분, 장르, 최초 발표일 등) |
 | **표현형 문헌** | `mkl:DocumentExpression` (`mkl:Document`) | 132건 | 975개 | 특정 언어·번역·판본 형태로 실현된 표현형 문헌 (번역문, 연재본 등) |
 | **실물형 문헌** | `mkl:DocumentItem` (`mkl:Document`) | 461건 | 3,768개 | 국립중앙도서관 URI, 신문 지면, 잡지 호수 등 물리적·서지적 실체가 확정된 실물형 문헌 |
-| **독서이력** | `rdf:reifies <<( S P O )>>` (`mkl:rei-000001`~`rei-001730`) | 1,730건 | 10,470개 | 독서(`read`), 비평(`criticize`), 번역(`translate`), 추천(`recommend`), 인용(`cite`), 언급(`referTo`) 진술 및 태도 점수·근거 문헌·추정 상태 메타데이터 |
-| **문헌-인물 관계** | `mkl:Document` → `foaf:Person` | 1,281건 | 1,281개 | 문헌별 저자(`author` 1,214), 참여자(`participant` 36), 편자(`editor` 18), 역자(`translator` 10), 발행인(`publisher` 3) 기여 관계 |
-| **문헌-문헌 관계** | `mkl:Document` → `mkl:Document` | 435건 | 435개 | 수록(`relation.hasPart` 357), 판본 계승(`relation.isVersionOf` 66), 구현(`isEmbodiedIn` 9), 번역(`isTranslationOf` 3) 관계 |
-| **합계** | - | **5,434건** | **27,760개** | - |
-
-  * **FRBR 기반 문헌 계층화:** 개념체(`mkl:DocumentWork`) – 표현형(`mkl:DocumentExpression`) – 실물형(`mkl:DocumentItem`)으로 문헌 개체를 구분하여 표현합니다.
-
+| **독서 관계** | `rdf:reifies <<( S P O )>>` (`mkl:rei-000001`~`rei-001730`) | 1,730건 | 10,470개 | 독서(`read`), 비평(`criticize`), 번역(`translate`), 추천(`recommend`), 인용(`cite`), 언급(`referTo`) 진술 및 태도 점수·근거 문헌·추정 상태 메타데이터 |
+| **문헌-인물 관계** | `mkl:Document` → `foaf:Person` | - | 1,281개 | 문헌별 저자(`author` 1,214), 참여자(`participant` 36), 편자(`editor` 18), 역자(`translator` 10), 발행인(`publisher` 3) 기여 관계 |
+| **문헌-문헌 관계** | `mkl:Document` → `mkl:Document` | - | 435개 | 수록(`relation.hasPart` 357), 판본 계승(`relation.isVersionOf` 66), 구현(`isEmbodiedIn` 9), 번역(`isTranslationOf` 3) 관계 |
+| **합계** | - | **3,718건** | **27,760개** | - |
 
 ## 2. 전체 데이터셋 구조 다이어그램
-(추후 보충)
+`readinglist_diagram.png`를 확인 바랍니다.
 
 ## 3. 네임스페이스 (Prefixes)
 
@@ -37,7 +34,7 @@
 
 ```
 
-## 4. 파일별 매핑 및 클래스·프로퍼티 명세
+## 4. 클래스·프로퍼티 명세
 
 ### 4.1. 인물 (`1. Person` → `foaf:Person`)
 
@@ -60,7 +57,7 @@
 
 * **URI 패턴:** `mkl:D000001` \~ `mkl:D001475`
 
-* **계층 구분:**
+* **FRBR에 기반한 하위 클래스 구분:**
   * `mkl:DocumentWork` (개념체): 추상적 저작 단위 (`2-1. DocumentWork` 시트, 882건)
   * `mkl:DocumentExpression` (표현형): 번역, 판본, 연재 등 특정 텍스트 실현 형태 (`2-2. DocumentExpression` 시트, 132건)
   * `mkl:DocumentItem` (실물형): 국립중앙도서관 소장본, 신문·잡지 호수 등 물리적·서지적 실체가 있고 온라인에서 확인 가능한 단위 (`2-3. DocumentItem` 시트, 461건)
@@ -73,10 +70,10 @@
   * `mkl:genre` (`xsd:string`): 해당 문헌의 장르 (예: `"시"`, `"소설"`, `"평론"`, `"신문"`, `"잡지"` 등)
   * `mkl:dateIssued` (`xsd:string`): 해당 문헌의 발행일 (개념체 문헌은 최초 발표일, 구체적 판본이 확정된 경우 해당 판의 발행일 기재. 예: `"1939.10."`, `"1933"`)
   * `dcterms:type` (`xsd:string`): 단일 도서로 출간된 것인지 도서·정기간행물 내 수록된 기사(Article) 형태인지를 구별 (`"책"`, `"글"`)
-  * `mkl:link` (`IRI` 또는 `xsd:string`): 원 자료가 아니더라도 텍스트를 열람할 수 있는 온라인 페이지 URL
+  * `mkl:link` (`IRI`): 원 자료가 아니더라도 텍스트를 열람할 수 있는 온라인 페이지 URL
   * `mkl:contributor.approver` (`xsd:string`): 해당 개체를 작성·검수한 작업자
 
-### 4.3. 독서 및 수용 관계 (`3. ReadingRelation` → RDF 1.2 Reification)
+### 4.3. 독서 관계 (`3. ReadingRelation` → RDF 1.2 Reification)
 
 * **Reifier URI 패턴:** `mkl:rei-000001` \~ `mkl:rei-001730`
 
@@ -90,8 +87,8 @@
   
 * **진술에 부가되는 메타데이터 프로퍼티:**
   * `mkl:attitude` (`xsd:integer`): 읽은 문헌에 대한 인물의 평가 태도 점수 (`1`: 매우 부정, `2`: 부정, `3`: 중립, `4`: 긍정, `5`: 매우 긍정, 판정 불가 시 `0`)
-  * `mkl:source` (`IRI`, `Range: mkl:Document`): 해당 독서·수용 사실을 확인할 수 있는 근거 문헌
-  * `mkl:contributor.presuming` (`IRI`, `Range: foaf:Person`): 작가가 해당 문헌을 읽었음을 판단할 수 있게 해 주는 다른 인물(판단내부저자)
+  * `mkl:source` (Range: `mkl:Document`): 해당 독서·수용 사실을 확인할 수 있는 근거 문헌
+  * `mkl:contributor.presuming` (Range: `foaf:Person`): 작가가 해당 문헌을 읽었음을 판단할 수 있게 해 주는 다른 인물(판단내부저자)
   * `mkl:presumption` (`xsd:string`): 해당 사실에 대한 추정 정도 (`"Confirmed"`: 확실한 경우, `"Presumed"`: 추정되는 경우, `"Suspended"`: 근거가 적어 유보가 필요한 경우)
   * `mkl:presumptionsource` (`xsd:string`): 추정의 근거가 되는 원문 구절
   * `mkl:originaltext` (`xsd:string`): 특정 문헌을 인용한 경우, 그 대상 문헌의 원문 구절
@@ -126,12 +123,12 @@ mkl:rei-000001 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000003 )>> ;
 
 문헌(`mkl:Document`) 간의 구조적 관계를 표현합니다.
 
-* mkl:hasPart (Domain: mkl:Document, Range: mkl:Document): A는 그 하위에 B를 포함한다. (단행본·잡지·신문 → 수록 글)
+* mkl:hasPart (Domain: `mkl:Document`, Range: `mkl:Document`): A는 그 하위에 B를 포함한다. (단행본·잡지·신문 → 수록 글)
 
-* mkl:isVersionOf (Domain: mkl:Document, Range: mkl:Document): A는 B라는 선행 버전을 가진다.
+* mkl:isVersionOf (Domain: `mkl:Document`, Range: `mkl:Document`): A는 B라는 선행 버전을 가진다.
 
-* mkl:isTranslationOf (Domain: mkl:Document, Range: mkl:Document): A는 B의 번역된 문헌이다.
+* mkl:isTranslationOf (Domain: `mkl:Document`, Range: `mkl:Document`): A는 B의 번역된 문헌이다.
 
-* mkl:isRealizedThrough (Domain: mkl:DocumentWork, Range: mkl:DocumentExpression): A는 B에 의해 실현된다.
+* mkl:isRealizedThrough (Domain: `mkl:DocumentWork`, Range: `mkl:DocumentExpression`): A는 B에 의해 실현된다. (개념체 → 표현형)
 
-* mkl:isEmbodiedIn (Domain: mkl:DocumentExpression, Range: mkl:DocumentItem): A는 B로 구현된다.
+* mkl:isEmbodiedIn (Domain: `mkl:DocumentExpression`, Range: `mkl:DocumentItem`): A는 B로 구현된다. (표현형 → 실물형)
