@@ -43,36 +43,42 @@ mkl:rei-000006 rdf:reifies <<( mkl:P000359 mkl:cite mkl:D000262 )>> ;
     mkl:attitude 2 ;
     mkl:source mkl:D000892 ;
     mkl:presumption "Presumed" ;
+    mkl:presumptionsource "당신은 나의 生活을 사랑하기 前에 나의 예술을 사랑하옵소서-하고 말한 『풀로-벨』은 十九世紀에 生存한 藝術家엿다고 文學史家는 가르처주리라. 그래서 『藝術을 爲한 藝術』은 『人生을 爲한 藝術』에 依하야 完全히 克服되엿다고 그들은 가르처주리라." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000007 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000001 )>> ;
     mkl:attitude 2 ;
     mkl:source mkl:D000893 ;
     mkl:presumption "Presumed" ;
+    mkl:presumptionsource "『샬르*ㅅ보-드렐』의 『惡의華』를 ㅅ더드러 보아라 " ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000008 rdf:reifies <<( mkl:P000359 mkl:read mkl:D001446 )>> ;
     mkl:attitude 2 ;
     mkl:source mkl:D000893 ;
     mkl:presumption "Presumed" ;
+    mkl:presumptionsource "그러고 『베르레느』의 가을의 시를 읊으라" ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000009 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000185 )>> ;
     mkl:attitude 2 ;
     mkl:source mkl:D000893 ;
     mkl:presumption "Presumed" ;
+    mkl:presumptionsource "『알벨*싸만』의 황혼의 시를 차저보라. 우리는 거긔에서 호흡하는 차듸찬 死의 속삭임과 嘆息을 우리의 마음에 들을 것이다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000010 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000969 )>> ;
     mkl:attitude 4 ;
     mkl:source mkl:D000893 ;
     mkl:presumption "Suspended" ;
+    mkl:presumptionsource "『ㅅ부르조아』詩人의 後裔의 한 사람이요 『푸로레타리아』 最初의 詩人인 『에세님』은 그러고 『마야콥스키』는 이윽고 死의 强烈한 誘惑에 ㅅ긋ㅅ가지 버티지 못하고 그 內部의 苦悶과 憧憬을 實現하엿다" ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000011 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000970 )>> ;
     mkl:attitude 4 ;
     mkl:source mkl:D000893 ;
     mkl:presumption "Suspended" ;
+    mkl:presumptionsource "『ㅅ부르조아』詩人의 後裔의 한 사람이요 『푸로레타리아』 最初의 詩人인 『에세님』은 그러고 『마야콥스키』는 이윽고 死의 强烈한 誘惑에 ㅅ긋ㅅ가지 버티지 못하고 그 內部의 苦悶과 憧憬을 實現하엿다" ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000012 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000379 )>> ;
@@ -2415,7 +2421,9 @@ mkl:rei-000341 rdf:reifies <<( mkl:P000359 mkl:criticize mkl:D000760 )>> ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000342 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000958 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000791 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "일즉이 『쫀 밀링튼, 씽그』가 그의 조국인 애란의 농민이나 어민의 『멜랑, 코리』와 『쪼이』를 일종의 애정을 가지고 표현식힌 것처럼 우리들의 고전적 작가는 『저류』 속에서 북방의 농민들의 무자비한 자연에 대한 가벼운 공포와 그들의 눈물겨운 희망을 교향식혓다." ;
     mkl:contributor.approver "유건수" .
 
@@ -3418,7 +3426,9 @@ mkl:rei-000484 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000020 )>> ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000485 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000278 )>> ;
+    mkl:attitude 2 ;
     mkl:source mkl:D000788 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "차라리 비애를  품고 그 비애를 기르고 잇던 『뮷세』의 늣김소리에 갓가운 것이 잇섯다." ;
     mkl:contributor.approver "유건수" .
 
@@ -3579,22 +3589,30 @@ mkl:rei-000507 rdf:reifies <<( mkl:P000359 mkl:read mkl:D000967 )>> ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000508 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000959 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000687 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "씨의이름이 남자의 이름같은곳에 원체 이무리가 숨어있는게나 아닐까하고 『맨스필드』의 귀여운점 『울프』의 높은향기는 남성으로서는 도저히 숭내낼수없는 그순란한감성(感性)에서 오는것이라고 나는생각한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000509 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000014 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000687 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "씨의이름이 남자의 이름같은곳에 원체 이무리가 숨어있는게나 아닐까하고 『맨스필드』의 귀여운점 『울프』의 높은향기는 남성으로서는 도저히 숭내낼수없는 그순란한감성(感性)에서 오는것이라고 나는생각한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000510 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000947 )>> ;
+    mkl:attitude 3 ;
     mkl:source mkl:D000687 ;
+    mkl:presumption "Confirmed" ;
     mkl:presumptionsource "물론 역사상의 인물이다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000511 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000392 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000687 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "씨뿐을 가리친 말은 물론아니나 조선에서는 시인 음악가 또는 다른방면에 있어서도 매우 커다란 미래를 가진 무서운 어린아이(콕토-의 말)들인 여자들을 곧결혼의 울타리속에 혹은 번잡하고틈없는 시종사리인 시집사리 속에 가두어두는 것은 얼마나 큰 불행인지 모른다." ;
     mkl:contributor.approver "유건수" .
 
@@ -3606,27 +3624,37 @@ mkl:rei-000512 rdf:reifies <<( mkl:P000359 mkl:cite mkl:D000270 )>> ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000513 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000335 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000877 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "가령 정지용 장서언 조영출 이상의시는 아러볼수가업다고 한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000514 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000956 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000877 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "가령 정지용 장서언 조영출 이상의시는 아러볼수가업다고 한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000515 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000601 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000877 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "가령 정지용 장서언 조영출 이상의시는 아러볼수가업다고 한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000516 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000337 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000877 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "가령 정지용 장서언 조영출 이상의시는 아러볼수가업다고 한다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000517 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000404 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000877 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "『뿌르톤』 의시론과 선언들은 그와 뭇『슈-르레알리스트』의 조흔 주해의임무를 다다햇고 생각한다." ;
     mkl:contributor.approver "유건수" .
 
@@ -3645,22 +3673,30 @@ mkl:rei-000519 rdf:reifies <<( mkl:P000359 mkl:cite mkl:D000402 )>> ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000520 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000404 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000899 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "『뿌르톤』『스-포-』『아라곤』등『슈-르레알리즘』의 수령들은 사실상 『다다』의 형장들이엿다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000521 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000267 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000899 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "『뿌르톤』『스-포-』『아라곤』등『슈-르레알리즘』의 수령들은 사실상 『다다』의 형장들이엿다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000522 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000207 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000899 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "『뿌르톤』『스-포-』『아라곤』등『슈-르레알리즘』의 수령들은 사실상 『다다』의 형장들이엿다." ;
     mkl:contributor.approver "유건수" .
 
 mkl:rei-000523 rdf:reifies <<( mkl:P000359 mkl:referTo mkl:D000404 )>> ;
+    mkl:attitude 4 ;
     mkl:source mkl:D000884 ;
+    mkl:presumption "Presumed" ;
     mkl:presumptionsource "『뿌르톤』이 초현실주의선언 속에서 초현실주의의 작시법으로 제시한 『형상의광선』이란 이것을가르친것이다." ;
     mkl:contributor.approver "유건수" .
 
